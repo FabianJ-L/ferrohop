@@ -24,8 +24,9 @@ also runs without the game, with its own demo level and graphics.
 - Move, rotate, follow, alpha, toggle, spawn, stop, pulse, shake and color triggers
 - Music, practice mode with checkpoints, saved progress
 - Opens main levels, levels saved in the game, and `.gmd` files
-- Native on Linux, no Proton needed. Windows and macOS builds are new and
-  hardly tested
+- Native on Linux, no Proton needed. The Windows build is new: it passes the
+  automatic tests, but has hardly been played. macOS is untested and has no
+  download yet, building it yourself may work
 - A bot that beats main levels 1 to 18, used to check the game rules
 
 ## Try it
@@ -44,7 +45,7 @@ cargo run --release            # menu
 cargo run --release -- demo    # only the demo level
 ```
 
-You need a GPU with Vulkan, Metal or Direct3D 12.
+You need a GPU with Vulkan, Direct3D 12 or Metal.
 
 | Key | |
 |---|---|
