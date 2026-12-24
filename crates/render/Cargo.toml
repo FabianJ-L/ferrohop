@@ -1,0 +1,17 @@
+[package]
+name = "ferrohop-render"
+description = "Draws levels on the GPU"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+bytemuck = { version = "1.25", features = ["derive"] }
+pollster = "1.0"
+png = "0.18"
+quick-xml = "0.43"
+ferrohop-game = { path = "../game" }
+ferrohop-level = { path = "../level" }
+wgpu = "31.0"

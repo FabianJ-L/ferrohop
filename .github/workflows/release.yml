@@ -1,0 +1,58 @@
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  build:
+    strategy:
+      matrix:
+        include:
+          # Older system, so that the program also starts on older ones.
+          - { os: ubuntu-22.04, name: linux-x86_64 }
+          - { os: windows-latest, name: windows-x86_64 }
+          - { os: macos-latest, name: macos-arm64 }
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libasound2-dev
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-about
+      - run: cargo build --release --locked -p ferrohop
+      - name: Pack
+        run: |
+          folder="ferrohop-${GITHUB_REF_NAME}-${{ matrix.name }}"
+          mkdir "$folder"
+          cargo about generate about.hbs -o "$folder/THIRD-PARTY-LICENSES.txt"
+          cp README.md LEGAL.md LICENSE NOTICE "$folder/"
+          if [ "$RUNNER_OS" = Windows ]; then
+            cp target/release/ferrohop.exe "$folder/"
+            7z a "$folder.zip" "$folder"
+          else
+            cp target/release/ferrohop "$folder/"
+            tar czf "$folder.tar.gz" "$folder"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.name }}
+          path: |
+            ferrohop-*.zip
+            ferrohop-*.tar.gz
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+      - run: sha256sum ferrohop-* > SHA256SUMS.txt
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" ferrohop-* SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --draft --title "ferrohop $GITHUB_REF_NAME" --generate-notes

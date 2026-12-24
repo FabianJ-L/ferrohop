@@ -1,0 +1,50 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+      - uses: Swatinem/rust-cache@v2
+      - name: Install ALSA and a software GPU
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libasound2-dev mesa-vulkan-drivers
+      - run: cargo fmt --check
+      - run: cargo clippy --workspace --all-targets --locked -- -D warnings
+      # Only the Linux machine is sure to have something to draw with.
+      - name: Test everything
+        if: runner.os == 'Linux'
+        run: cargo test --workspace --locked --release
+      - name: Test what needs no GPU
+        if: runner.os != 'Linux'
+        run: cargo test --workspace --exclude ferrohop-render --locked --release
+  licenses:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: EmbarkStudios/cargo-deny-action@v2
+        with:
+          command: check licenses sources
+  no-game-files:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Only our own pictures, no sheets, songs, fonts or levels
+        run: |
+          found=$(git ls-files | grep -iE '\.(png|jpe?g|webp|gif|plist|fnt|mp3|ogg|wav|dat|gmd|lvl)$' | grep -vxF docs/demo.gif || true)
+          if [ -n "$found" ]; then echo "Not allowed, see LEGAL.md:"; echo "$found"; exit 1; fi

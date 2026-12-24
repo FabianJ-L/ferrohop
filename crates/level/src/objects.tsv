@@ -1,0 +1,728 @@
+# id class width height dx dy z_layer z_order main detail parts(name:role:dx:dy:rotation:mirror)
+1	solid	30	30	0.0	0.0	5	2	1004	1	square_01:m:0:0:0:w
+2	solid	30	30	0.0	0.0	5	2	1004	1	square_02:m:0:0:0:w
+3	solid	30	30	0.0	0.0	5	2	1004	1	square_03:m:0:0:0:w
+4	solid	30	30	0.0	0.0	5	2	1004	1	square_09:m:0:0:0:w
+5	deco	31	31	0.0	0.0	1	-7	1004	1	square_05:n:0:0:0:w
+6	solid	30	30	0.0	0.0	5	2	1004	1	square_06:m:0:0:0:w
+7	solid	30	30	0.0	0.0	5	2	1004	1	square_07:m:0:0:0:w
+8	hazard	31	31	0.0	0.0	5	2	1004	1	spike_01:m:0:0:0:w
+9	hazard	31	22	0.0	-3.25	5	2	1004	1	pit_01:k:0:-3.25:0:w
+10	deco	24	74	3.5	-0.75	5	10	1011	1	portal_01_back:b:3.5:-0.75:0:w portal_01_front:n:3.5:-0.75:0:w
+11	deco	24	74	3.5	-0.75	5	10	1011	1	portal_02_back:b:3.5:-0.75:0:w portal_02_front:n:3.5:-0.75:0:w
+12	deco	33	84	3.5	0.25	5	10	1011	1	portal_03_back:b:3.5:0.25:0:w portal_03_front:n:3.5:0.25:0:w
+13	deco	33	84	3.5	0.25	5	10	1011	1	portal_04_back:b:3.5:0.25:0:w portal_04_front:n:3.5:0.25:0:w
+15	deco	8	43	0.0	0.0	1	-6	1004	1007	rod_01:m:0:0.5:0:w rod_ball_01:d:0:21:0:w
+16	deco	7	27	0.0	-0.25	1	-6	1004	1007	rod_02:m:0:-0.25:0:w rod_ball_01:d:0:13:0:w
+17	deco	6	14	0.0	0.0	1	-6	1004	1007	rod_03:m:0:0:0:w rod_ball_01:d:0:6:0:w
+18	deco	126	41	-0.25	0.75	3	9	1007	1	d_spikes_01:m:0.25:-0.75:0:w
+19	deco	104	36	-0.5	0.0	3	9	1007	1	d_spikes_02:m:0:0:0:w
+20	deco	71	28	-0.25	0.75	3	9	1007	1	d_spikes_03:m:-0.25:-0.25:0:w
+21	deco	40	13	0.0	-0.25	3	9	1007	1	d_spikes_04:m:0:-0.75:0:w
+22	trigger	0	0	0	0	5	0	0	0	-
+23	trigger	0	0	0	0	5	0	0	0	-
+24	trigger	0	0	0	0	5	0	0	0	-
+25	trigger	0	0	0	0	5	0	0	0	-
+26	trigger	0	0	0	0	5	0	0	0	-
+27	trigger	0	0	0	0	5	0	0	0	-
+28	trigger	0	0	0	0	5	0	0	0	-
+29	trigger	0	0	0	0	5	0	0	0	-
+30	trigger	0	0	0	0	5	0	0	0	-
+31	trigger	0	0	0	0	5	0	0	0	-
+32	trigger	0	0	0	0	5	0	0	0	-
+33	trigger	0	0	0	0	5	0	0	0	-
+34	trigger	0	0	0	0	5	0	0	0	-
+35	deco	26	4	-0.5	0.0	3	12	1011	1	bump_01:m:-0.5:0.5:0:w
+36	deco	31	31	0.0	0.0	3	12	1011	1	ring_01:n:0:0:0:w
+39	hazard	31	14	0.0	-0.5	5	2	1004	1	spike_02:m:0:-0.5:0:w
+40	solid	30	16	0.0	0.0	5	2	1004	1	plank_01_color:k:0:0:0:w plank_01:m:0:-0.5:0:w
+41	deco	20	70	0.0	0.0	3	9	1007	1	chain_01:m:0:-0.5:0:w
+45	deco	43	90	3.5	0.0	5	10	1011	1	portal_05_back:b:3.5:0:0:w portal_05_front:n:3.5:0:0:w
+46	deco	43	90	3.5	0.0	5	10	1011	1	portal_06_back:b:3.5:0:0:w portal_06_front:n:3.5:0:0:w
+47	deco	32	83	3.75	0.0	5	10	1011	1	portal_07_back:b:3.75:0:0:w portal_07_front:n:3.75:0:0:w
+48	deco	116	38	0.0	0.75	3	9	1007	1	d_cloud_01:m:0:0.75:0:w
+49	deco	81	32	0.0	0.75	3	9	1007	1	d_cloud_02:m:0:-0.25:0:w
+50	deco	31	31	0.0	0.0	3	9	1007	1	d_ball_01:m:0:0:0:w
+51	deco	31	31	0.0	0.0	3	9	1007	1	rod_ball_01:m:0:0:0:w
+52	deco	31	26	0.0	0.0	3	9	1007	1	d_ball_03:m:0:0:0:w
+53	deco	31	31	0.0	0.0	3	9	1007	1	d_ball_04:m:0:0:0:w
+54	deco	31	29	0.0	0.0	3	9	1007	1	d_ball_05:m:0:0.5:0:w
+55	trigger	0	0	0	0	5	0	0	0	-
+56	trigger	0	0	0	0	5	0	0	0	-
+57	trigger	0	0	0	0	5	0	0	0	-
+58	trigger	0	0	0	0	5	0	0	0	-
+59	trigger	0	0	0	0	5	0	0	0	-
+60	deco	28	31	-0.75	0.0	3	9	1007	1	d_ball_06:m:0.25:0:0:w
+61	hazard	31	17	0.0	-4.0	5	2	1004	1	pit_04:k:0:-4:0:w
+62	solid	30	17	0.0	0.0	5	2	1004	1	square_b_01:k:0:0:0:w blockOutline_02:m:0:7.5:0:w
+63	solid	30	30	0.0	0.0	5	2	1004	1	square_b_02:k:0:0:0:w blockOutline_03:m:-0.5:0.5:0:w
+64	solid	15	13	0.0	0.25	5	2	1004	1	square_b_03:k:-0.5:0:0:w smallOutline_01:m:0:6:0:w
+65	solid	30	17	0.0	0.0	5	2	1004	1	square_b_04:k:0:0:0:w blockOutline_02:m:0:7.5:0:w
+66	solid	30	17	0.0	0.0	5	2	1004	1	square_b_05:k:0:0:0:w blockOutline_02:m:0:7.5:0:w
+67	deco	26	7	0.0	0.0	3	12	1004	1	gravbump_01:n:0:0:0:w
+68	solid	30	16	0.0	0.5	5	2	1004	1	square_b_06:k:0:0:0:w blockOutline_02:m:0:7.5:0:w
+69	solid	30	30	0.0	0.0	5	2	1004	1	square_c_05:m:0:0:0:w blockOutline_01:m:0:0:0:w
+70	solid	30	30	0.0	0.0	5	2	1004	1	square_c_05:m:0:0:0:w blockOutline_02:m:0:14.25:0:w
+71	solid	30	30	0.0	0.0	5	2	1004	1	square_c_05:m:0:0:0:w blockOutline_03:m:-0.5:0.5:0:w
+72	solid	30	30	0.0	0.0	5	2	1004	1	square_c_05:m:0:0:0:w blockOutline_08:m:-13.5:14:0:w
+73	deco	31	31	0.0	0.0	1	-7	1004	1	square_c_05:m:0:0:0:w
+74	solid	30	30	0.0	0.0	5	2	1004	1	square_c_05:m:0:0:0:w blockOutline_04:m:0:0:0:w
+75	solid	30	30	0.0	0.0	5	2	1004	1	square_c_05:m:0:0:0:w lightsquare_01_07:m:0:0:0:w
+76	solid	30	30	0.0	0.0	5	2	1004	1	square_d_05:n:0:0:0:w lightsquare_04_02:m:0:14.5:0:w lightsquare_04_02:m:0:-14.5:0:w lightsquare_04_sideLine:m:-14.5:0:0:w lightsquare_04_sideLine:m:14.5:0:0:w
+77	solid	30	30	0.0	0.0	5	2	1004	1	square_d_05:n:0:0:0:w lightsquare_04_02:m:0:14.5:0:w
+78	solid	30	30	0.0	0.0	5	2	1004	1	square_d_05:n:0:0:0:w lightsquare_04_02:m:0:14.5:0:w lightsquare_04_sideLine:m:-14.5:0:0:w
+80	deco	31	31	0.0	0.0	1	-7	1004	1	square_d_05:n:0:0:0:w
+81	solid	30	30	0.0	0.0	5	2	1004	1	square_d_05:n:0:0:0:w lightsquare_04_02:m:0:14.5:0:w lightsquare_04_sideLine:m:-14.5:0:0:w lightsquare_04_sideLine:m:14.5:0:0:w
+82	solid	30	30	0.0	0.0	5	2	1004	1	square_d_05:n:0:0:0:w lightsquare_04_sideLine:m:-14.5:0:0:w lightsquare_04_sideLine:m:14.5:0:0:w
+83	solid	30	30	0.0	0.0	5	2	1004	1	square_08:n:0:0:0:w blockOutline_01:m:0.5:0.5:0:w
+84	deco	31	31	0.0	0.0	3	12	1004	1	gravring_01:n:0:0:0:w
+85	deco	71	71	0.0	0.0	3	9	1007	1	d_cogwheel_01:m:0:0:0:q
+86	deco	55	55	0.0	0.0	3	9	1007	1	d_cogwheel_02:m:0:0.5:0:w
+87	deco	39	39	0.0	0.0	3	9	1007	1	d_cogwheel_03:m:0:0:0:w
+88	saw	86	86	0.0	0.0	5	1	1004	1	sawblade_01:k:0:0:0:h
+89	saw	61	61	0.0	0.0	5	1	1004	1	sawblade_02:k:0:0:0:w
+90	solid	30	30	0.0	0.0	5	2	1004	1	@:k:0:0:0:w blockOutline_01:m:0:0:0:w
+91	solid	30	30	0.0	0.0	5	2	1004	1	@:k:0:0:0:w blockOutline_02:m:0:14.25:0:w
+92	solid	30	30	0.0	0.0	5	2	1004	1	@:k:0:0:0:w blockOutline_03:m:0:0:0:w
+93	solid	30	30	0.0	0.0	5	2	1004	1	@:k:0:0:0:w blockOutlineOuter1_01:m:-14:14:0:w
+94	deco	31	31	0.0	0.0	5	1	1004	1	@:k:0:0:0:w
+95	solid	30	30	0.0	0.0	5	2	1004	1	@:k:0:0:0:w blockOutline_04:m:0:0:0:w
+96	solid	30	30	0.0	0.0	5	2	1004	1	@:k:0:0:0:w lightsquare_01_07:m:0:0:0:w
+97	deco	26	26	0.0	0.0	3	9	1007	1	d_cogwheel_04:m:0:-0.5:0:w
+98	saw	40	40	0.25	0.0	5	1	1004	1	sawblade_03:k:0.25:0:0:w
+99	deco	30	88	5.25	0.25	5	10	1004	1	portal_08_back:b:5.25:0.25:0:w portal_08_front:n:5.25:0.25:0:w
+101	deco	30	88	5.25	0.25	5	10	1004	1	portal_09_back:b:5.25:0.25:0:w portal_09_front:n:5.25:0.25:0:w
+103	hazard	21	20	0.0	0.0	5	2	1004	1	spike_03:m:0:0:0:w
+104	trigger	0	0	0	0	5	0	0	0	-
+105	trigger	0	0	0	0	5	0	0	0	-
+106	deco	28	67	0.0	0.0	3	9	1007	1	d_02_chain_01:m:0:-0.5:0:w
+107	deco	28	39	0.0	0.0	3	9	1007	1	d_02_chain_02:m:0:0:0:w
+110	deco	20	35	0.0	0.0	3	9	1007	1	d_chain_02:m:0:0:0:w
+111	deco	33	84	0.75	-0.25	5	10	1004	1	portal_10_back:b:0.75:-0.25:0:w portal_10_front:n:0.75:-0.25:0:w
+113	deco	126	39	0.0	1.0	3	9	1007	1	d_brick_01:m:0:1:0:w
+114	deco	87	33	0.0	1.0	3	9	1007	1	d_brick_02:m:0:0:0:w
+115	deco	57	26	0.0	1.5	3	9	1007	1	d_brick_03:m:0:0.5:0:w
+116	solid	30	30	0.0	0.0	5	2	1004	1	square_f_01:m:0:0:0:w
+117	solid	30	30	0.0	0.0	5	2	1004	1	square_f_02:m:0:0:0:w
+118	solid	30	30	0.0	0.0	5	2	1004	1	square_f_03:m:0:0:0:w
+119	solid	30	30	0.0	0.0	5	2	1004	1	square_f_05:m:0:0:0:w
+120	deco	31	31	0.0	0.0	1	-7	1004	1	square_f_05:n:0:0:0:w
+121	solid	30	30	0.0	0.0	5	2	1004	1	square_f_06:m:0:0:0:w
+122	solid	30	30	0.0	0.0	5	2	1004	1	square_f_07:m:0:0:0:w
+123	deco	27	31	-0.5	0.0	3	1	1007	1	d_thorn_01:m:0:0:0:w
+124	deco	18	32	-0.5	-0.5	3	1	1007	1	d_thorn_02:m:0.5:-0.5:0:w
+125	deco	20	30	-0.5	-0.5	3	1	1007	1	d_thorn_03:m:-0.5:0:0:w
+126	deco	18	21	-0.5	0.0	3	1	1007	1	d_thorn_04:m:0:0:0:w
+127	deco	13	18	0.25	0.0	3	1	1007	1	d_thorn_05:m:0.75:0:0:w
+128	deco	48	47	0.5	-0.5	3	1	1007	1	d_thorn_06:m:0.5:0:0:w
+129	deco	80	33	0.0	0.0	3	9	1007	1	d_cloud_03:m:0:0:0:w
+130	deco	115	45	-0.5	0.0	3	9	1007	1	d_cloud_04:m:-0.5:0:0:w
+131	deco	39	19	0.0	0.0	3	9	1007	1	d_cloud_05:m:0:0:0:w
+132	deco	47	35	-0.5	0.0	3	10	1007	1	d_arrow_01:m:-0.5:0:0:w
+133	deco	15	48	0.0	0.0	3	10	1007	1	d_exmark_01:m:0:0:0:w
+134	deco	15	31	0.0	-0.5	3	9	1007	1	d_art_01:m:0:0:0:w
+135	hazard	40	44	0.25	5.25	5	2	1004	1	pit_b_02:k:-1.25:9.25:0:w
+136	deco	35	48	0.0	0.0	3	10	1007	1	d_qmark_01:m:0:0:0:w
+137	deco	81	80	0.0	-0.5	3	9	1007	1	d_wheel_01:m:0:-0.5:0:h
+138	deco	52	51	0.0	-0.5	3	9	1007	1	d_wheel_02:m:0:0:0:w
+139	deco	29	28	0.0	0.0	3	9	1007	1	d_wheel_03:m:0:0:0:w
+140	deco	26	6	0.0	0.0	3	12	1004	1	bump_03:n:0:0:0:w
+141	deco	31	31	0.0	0.0	3	12	1004	1	ring_03:n:-0.5:0:0:w
+142	deco	30	30	0	0	3	9	1004	1	secretCoin_01:n:0:0:0:w
+143	brick	30	30	0.0	0.0	5	2	1004	1	brick_02:n:0:0:0:w brick_02:m:0:0:0:w
+144	hazard	31	31	0.0	0.0	5	2	1004	1	invis_spike_01:m:0:0:0:w
+145	hazard	21	20	0.0	0.0	5	2	1004	1	invis_spike_03:m:0:0:0:w
+146	solid	30	30	0.0	0.0	5	2	1004	1	invis_square_01:m:-0.5:0:0:w
+147	solid	30	16	0.0	0.0	5	2	1004	1	blockOutline_11:m:0:0:0:w
+148	deco	29	29	0.0	0.0	3	9	1007	1	d_pixelArt01_006:m:0:0:0:w
+149	deco	27	26	0.0	0.0	3	9	1007	1	colorSpike_01_color:m:0:1:0:w
+150	deco	45	45	0.0	0.0	3	10	1007	1	d_cross_01:m:0:0:0:w
+151	deco	13	40	0.0	-1.0	3	9	1007	1	d_spikeart_01:m:0:-0.5:0:w
+152	deco	17	30	0.0	-0.5	3	9	1007	1	d_spikeart_02:m:0:0:0:w
+153	deco	10	19	0.25	0.0	3	9	1007	1	d_spikeart_03:m:0.25:-0.5:0:w
+154	deco	69	69	0.0	0.0	3	9	1007	1	d_spikewheel_01:m:0:0:0:q
+155	deco	48	40	0.0	6.0	3	9	1007	1	d_spikewheel_02:m:0:5.5:0:w
+156	deco	11	39	0.0	-0.5	3	9	1007	1	d_spikewheel_03:m:0:0:0:w
+157	deco	31	27	0.0	0.0	3	9	1007	1	d_wave_01:m:0:0:0:w
+158	deco	31	24	0.0	0.0	3	9	1007	1	d_wave_02:m:0.5:1:0:w
+159	deco	31	25	0.0	0.0	3	9	1007	1	d_wave_03:m:0:0.5:0:w
+160	solid	30	30	0.0	0.0	5	2	1004	1	square_g_05:n:0.5:0:0:w blockOutline_01:m:0:0:0:w
+161	solid	30	30	0.0	0.0	5	2	1004	1	square_g_05:n:0:0:0:w blockOutline_02:m:0:14.25:0:w
+162	solid	30	30	0.0	0.0	5	2	1004	1	square_g_03:n:0:0:0:w blockOutline_03:m:-0.5:0.5:0:w
+163	solid	30	30	0.0	0.0	5	2	1004	1	square_g_04:n:0:0:0:w blockOutlineThick_04:m:-14.5:14.5:0:w
+164	deco	31	31	0.0	0.0	1	-7	1004	1	square_g_05:n:0:0:0:w
+165	solid	30	30	0.0	0.0	5	2	1004	1	square_g_06:n:0:0:0:w blockOutline_04:m:0:0:0:w
+166	solid	30	30	0.0	0.0	5	2	1004	1	square_g_07:n:0:0:0:w lightsquare_01_07:m:0:0:0:w
+167	solid	30	30	0.0	0.0	5	2	1004	1	square_g_08:n:0:0:0:w lightsquare_02_08:m:0:14.5:0:w
+168	solid	30	30	0.0	0.0	5	2	1004	1	square_g_09:n:0.5:0.5:0:w blockOutline_01:m:0:0:0:w
+169	solid	30	30	0.0	0.0	5	2	1004	1	square_g_10:n:0:0:0:w blockOutline_01:m:0:0:0:w
+170	solid	30	22	0.0	0.0	5	2	1004	1	square_h_01:m:0:0:0:w
+171	solid	30	22	0.0	0.0	5	2	1004	1	square_h_02:m:0:0:0:w
+172	solid	30	22	0.0	0.0	5	2	1004	1	square_h_03:m:0:0:0:w
+173	solid	30	30	0.0	0.0	5	2	1004	1	square_h_04:m:0:0:0:w
+174	solid	30	22	-0.5	0.0	5	2	1004	1	square_h_05:m:0:0:0:w
+175	solid	30	30	0.0	0.0	5	2	1004	1	square_h_06:m:0:0:0:w
+176	solid	15	22	0.0	0.0	5	2	1004	1	square_h_07:m:0:0:0:w
+177	hazard	31	31	0.0	0.0	5	2	1004	1	iceSpike_01:m:-0.5:0:0:w
+178	hazard	31	16	0.0	-0.5	5	2	1004	1	iceSpike_02:m:0:-0.5:0:w
+179	hazard	21	21	0.0	0.0	5	2	1004	1	iceSpike_03:m:-0.5:0:0:w
+180	deco	55	55	0.0	0.0	3	9	1007	1	d_cartwheel_01:m:0:0:0:q
+181	deco	37	37	0.0	0.0	3	9	1007	1	d_cartwheel_02:m:-0.5:0:0:w
+182	deco	26	25	0.0	0.0	3	9	1007	1	d_cartwheel_03:m:0:0:0:w
+183	saw	84	84	0.0	0.0	5	1	1004	1	blade_b_01:m:0:0:0:q
+184	saw	61	52	0.0	8.75	5	1	1004	1	blade_b_02:m:0:7.75:0:w
+185	saw	11	40	0.0	-0.5	5	1	1004	1	blade_b_03:m:0:0:0:w
+186	saw	83	84	0.0	0.0	5	1	1004	1	blade_01:m:0:0:0:q
+187	saw	62	61	0.0	-0.5	5	1	1004	1	blade_02:m:0:0:0:w
+188	saw	43	43	0.0	0.0	5	1	1004	1	blade_03:m:0:0:0:w
+190	deco	15	50	0.0	0.0	3	9	1007	1	d_art_02:m:0:0:0:w
+191	deco	31	31	0.0	0.0	1	-6	1004	1	spike_01:k:0:0:0:w
+192	solid	30	22	0.0	0.0	5	2	1004	1	square_h_08:m:0:0:0:w
+193	deco	31	31	0.0	0.0	1	-7	1004	1	square_g_11:n:0:0:0:w
+194	solid	22	22	0.0	0.0	5	2	1004	1	square_h_09:m:0:0:0:w
+195	solid	16	16	0.0	0.0	5	2	1004	1	square_01_small_color:k:-1:1:0:w square_01_small:m:0:0:0:w
+196	solid	16	8	0.0	0.0	5	2	1004	1	plank_01_small_color:k:-1:1:0:w plank_01_small:m:0:-0.5:0:w
+197	solid	23	22	0.0	0.0	5	2	1004	1	square_h_10:m:0:0:0:w
+198	deco	31	14	0.0	-0.5	1	-6	1004	1	spike_02:k:0:0:0:w
+199	deco	21	20	0.0	0.0	1	-6	1004	1	spike_03:k:0:0:0:w
+200	deco	35	44	0.0	-0.25	1	-6	1004	1	boost_01:n:0:-0.25:0:w
+201	deco	33	56	0.0	0.0	1	-6	1004	1	boost_02:n:0:0:0:w
+202	deco	51	56	0.0	0.0	1	-6	1004	1	boost_03:n:0:0:0:w
+203	deco	65	56	0.0	0.0	1	-6	1004	1	boost_04:n:0:0:0:w
+204	solid	16	8	0.0	0.0	5	2	1004	1	colorPlank_01_small:m:0:0:0:w
+205	hazard	31	14	0.0	-0.5	5	2	1004	1	invis_spike_02:m:0:-0.5:0:w
+206	solid	16	16	0.0	0.0	5	2	1004	1	blockOutline_10:m:0:0:0:w
+207	solid	30	30	0.0	0.0	5	2	1004	1	block005b_05:d:0:0:0:w blockOutline_01:m:0:0:0:w
+208	solid	30	30	0.0	0.0	5	2	1004	1	block005b_05:d:0:0:0:w block008_topcolor_15:m:0:14.5:0:w
+209	solid	30	30	0.0	0.0	5	2	1004	1	block005b_05:d:0:0:0:w blockOutline_03:m:0:0:0:w
+210	solid	30	30	0.0	0.0	5	2	1004	1	block005b_05:d:0:0:0:w blockOutlineThick_04:m:-14.5:14.5:0:w
+211	deco	31	31	0.0	0.0	1	-7	1004	1	block005b_05:m:0:0:0:w
+212	solid	30	30	0.0	0.0	5	2	1004	1	block005b_05:d:0:0:0:w lightsquare_01_06:m:0:0:0:w
+213	solid	30	30	0.0	0.0	5	2	1004	1	block005b_05:d:0:0:0:w lightsquare_01_07:m:0:0:0:w
+215	solid	30	16	0.0	0.0	5	2	1004	1	colorPlank_01_color:d:0:0:0:w blockOutline_11:m:0:0:0:w
+216	hazard	31	31	0.0	0.0	5	2	1004	1	colorSpike_01_color:d:0:0:0:w colorSpike_01:m:0:0:0:w
+217	hazard	31	14	0.0	-0.5	5	2	1004	1	colorSpike_02_color:d:0:-0.5:0:w colorSpike_02:m:0:-0.5:0:w
+218	hazard	30	30	0	0	5	2	1004	1	colorSpike_03_color:d:0:0:0:w colorSpike_03:m:0:0:0:w
+219	solid	16	8	0.0	0.0	5	2	1004	1	colorPlank_01_small_color:d:0:0:0:w colorPlank_01_small:m:0:0:0:w
+220	solid	16	16	0.0	0.0	5	2	1004	1	colorSquare_01_small_color:d:0:0:0:w blockOutline_10:m:0:0:0:w
+221	trigger	0	0	0	0	5	0	0	0	-
+222	deco	96	96	0.0	0.0	3	9	1006	1	d_roundCloud_01:m:0:0:0:q
+223	deco	58	64	0.0	0.0	3	9	1004	1	d_roundCloud_02:n:0:0:0:w
+224	deco	37	36	0.0	0.0	3	9	1004	1	d_roundCloud_03:n:0:-0.5:0:w
+225	deco	31	17	0.0	0.0	3	9	1004	1	d_swirve_01:n:0:-0.5:0:w
+226	deco	24	24	0.0	0.0	3	9	1004	1	d_swirve_02:n:0.5:1:0:w
+227	deco	31	23	0.0	0.0	3	9	1004	1	d_bar_01:n:0:0:0:w
+228	deco	16	16	0.0	0.0	3	9	1004	1	d_bar_02:n:0:0:0:w
+229	deco	31	31	0.0	0.0	3	9	1004	1	d_bar_03:n:0:0:0:w
+230	deco	31	31	0.0	0.0	3	9	1004	1	d_bar_04:n:0:0:0:w
+231	deco	16	31	0.0	0.0	3	9	1004	1	d_smallbar_01:n:0:0:0:w
+232	deco	23	23	4.0	-4.0	3	9	1004	1	d_smallbar_02:n:3.5:-3.5:0:w
+233	deco	31	31	0.0	0.0	3	9	1004	1	d_square_03_01:m:0:0:0:w
+234	deco	31	16	0.0	0.0	3	9	1004	1	d_square_03_02:m:0:0:0:w
+235	deco	16	16	0.0	0.0	3	9	1004	1	d_square_03_03:m:0:0:0:w
+236	deco	51	51	0.0	0.0	3	10	1004	1	d_circle_01:m:0:0:0:w
+237	deco	14	31	0.0	0.0	3	9	1007	1	d_link_01:m:0:0:0:w
+238	deco	22	22	4.5	-4.5	3	9	1007	1	d_link_02:m:4:-4:0:w
+239	deco	31	22	0.0	-4.5	3	9	1007	1	d_link_03:m:0:-4:0:w
+240	deco	31	31	0.0	0.0	3	9	1007	1	d_link_04:m:0:0:0:w
+241	deco	14	22	0.0	-4.5	3	9	1007	1	d_link_05:m:0:-4:0:w
+242	deco	31	31	0.0	0.0	3	9	1004	1	d_bar_07:m:0:0:0:w
+243	hazard	30	17	-0.5	-6.0	5	2	1004	1	pit_04_02:k:-0.5:-6:0:w
+244	hazard	31	16	0.0	-4.75	5	2	1004	1	pit_04_03:k:0:-4.75:0:w
+245	deco	31	16	0.0	0.0	1	-7	1004	1	square_f_brick01:n:0:0:0:w
+246	deco	16	16	0.0	0.0	1	-7	1004	1	lightsquare_05_brick03:n:0:0:0:w
+247	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_02_01_color:d:0:0:0:w blockOutline_01:m:0:0:0:w
+248	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_02_02_color:d:0:0:0:w block008_topcolor_15:m:0:14.5:0:w
+249	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_02_03_color:d:0:0:0:w blockOutline_03:m:0:0:0:w
+250	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_02_04_color:d:0:0:0:w blockOutlineThick_04:m:-14.5:14.5:0:w
+251	deco	31	31	0.0	0.0	1	-7	1004	1	lightsquare_02_05_color:m:0:0:0:w
+252	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_02_06_color:d:0:0:0:w lightsquare_01_06:m:0:0:0:w
+253	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_02_07_color:d:0:0:0:w lightsquare_01_07:m:0:0:0:w
+254	deco	31	31	0.0	0.0	1	-7	1004	1	lightsquare_02_08_color:d:0:0:0:w lightsquare_02_08:m:0:14.5:0:w
+255	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_03_02_color:d:0:0:0:w blockOutline_01:m:0:0:0:w
+256	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_03_02_color:d:0:0:0:w block008_topcolor_15:m:0:14.5:0:w
+257	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_03_02_color:d:0:0:0:w blockOutline_03:m:0:0:0:w
+258	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_03_02_color:d:0:0:0:w blockOutlineThick_04:m:-14.5:14.5:0:w
+259	deco	31	31	0.0	0.0	1	-7	1004	1	lightsquare_03_02_color:m:0:0:0:w
+260	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_03_02_color:d:0:0:0:w lightsquare_01_06:m:0:0:0:w
+261	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_03_02_color:d:0:0:0:w lightsquare_01_07:m:0:0:0:w
+263	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_04_05_color:d:0:0:0:w lightsquare_04_02:m:0:14.5:0:w lightsquare_04_02:m:0:-15:0:w lightsquare_04_sideLine:m:-14.5:0:0:w lightsquare_04_sideLine:m:15:0:0:w
+264	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_04_05_color:d:0:0:0:w lightsquare_04_02:m:0:14.5:0:w lightsquare_04_02:m:0:-15:0:w lightsquare_04_sideLine:m:-14.5:0:0:w lightsquare_04_sideLine:m:15:0:0:w
+265	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_04_05_color:d:0:0:0:w lightsquare_04_02:m:0:14.5:0:w lightsquare_04_02:m:0:-15:0:w lightsquare_04_sideLine:m:-14.5:0:0:w lightsquare_04_sideLine:m:15:0:0:w
+266	deco	31	31	0.0	0.0	1	-7	1004	1	lightsquare_04_05_color:d:0:0:0:w lightsquare_04_02:m:0:14.5:0:w lightsquare_04_02:m:0:-15:0:w lightsquare_04_sideLine:m:-14.5:0:0:w lightsquare_04_sideLine:m:15:0:0:w
+267	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_04_05_color:d:0:0:0:w lightsquare_04_02:m:0:14.5:0:w lightsquare_04_02:m:0:-15:0:w lightsquare_04_sideLine:m:-14.5:0:0:w lightsquare_04_sideLine:m:15:0:0:w
+268	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_04_05_color:d:0:0:0:w lightsquare_04_02:m:0:14.5:0:w lightsquare_04_02:m:0:-15:0:w lightsquare_04_sideLine:m:-14.5:0:0:w lightsquare_04_sideLine:m:15:0:0:w
+269	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_05_06_color:d:0:0:0:w blockOutline_01:m:0:0:0:w
+270	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_05_08_color:d:0:0:0:w block008_topcolor_15:m:0:14.5:0:w
+271	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_05_03_color:d:0:0:0:w blockOutline_03:m:0:0:0:w
+272	solid	2	2	-14.5	14.5	5	2	1004	1	blockOutlineOuter1_01:m:-14:14:0:w
+273	deco	31	31	0.0	0.0	1	-7	1004	1	lightsquare_05_05_color:m:0:0:0:w
+274	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_05_06_color:d:0:0:0:w lightsquare_01_06:m:0:0:0:w
+275	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_05_06_color:d:0:0:0:w lightsquare_01_07:m:0:0:0:w
+277	deco	31	16	0.0	0.0	1	-7	1004	1	lightsquare_05_brick02:m:0:0:0:w
+278	deco	16	16	0.0	0.0	1	-7	1004	1	lightsquare_05_brick03:m:0:0:0:w
+279	deco	31	31	0.0	0.0	3	9	1007	1	d_square_01:m:0:0:0:w
+280	deco	31	31	0.0	0.0	3	9	1007	1	d_square_02:m:0:0:0:w
+281	deco	31	31	0.0	0.0	3	9	1007	1	d_square_04:m:0:0:0:w
+282	deco	31	31	0.0	0.0	3	9	1007	1	d_square_05:m:0:0:0:w
+283	deco	31	23	0.0	-4.0	3	9	1007	1	d_smallbar_03:m:0:-3.5:0:w
+284	deco	31	31	0.0	0.0	3	9	1007	1	d_smallbar_04:m:0:0:0:w
+285	deco	12	16	0.0	-7.75	3	9	1007	1	d_smallbar_05:m:0:-7.75:0:w
+286	deco	40	88	1.0	0.0	5	10	1004	1	portal_11_back:b:1:0:0:w portal_11_front:n:1:0:0:w
+287	deco	40	88	1.0	0.0	5	10	1004	1	portal_12_back:b:1:0:0:w portal_12_front:n:1:0:0:w
+289	slope	30	30	0.0	0.0	5	2	1004	1	triangle_a_02:n:0:0:0:w blockOutline_14:m:0:0:0:w
+290	slope	60	30	0.0	0.0	5	2	1004	1	triangle_a_04:n:0:0:0:w blockOutline_15:m:0:0:0:w
+295	slope	60	30	0.0	0.0	5	2	1004	1	triangle_f_04:n:0.25:-0.25:0:w blockOutline_15:m:0:0:0:w
+299	slope	30	30	0.0	0.0	5	2	1004	1	triangle_c_02:n:0:0:0:w blockOutline_14:m:0:0:0:w
+301	slope	60	30	0.0	0.0	5	2	1004	1	triangle_c_04:n:0.5:0:0:w blockOutline_15:m:0:0:0:w
+305	deco	26	26	2.75	-2.75	5	2	1004	1	triangle_d_02:n:2.75:-2.75:0:w blockOutline_16:m:0:1:0:w
+307	slope	60	30	2.75	-1.5	5	2	1004	1	triangle_d_04:n:2.75:-1.5:0:w blockOutline_17:m:0:-0.75:0:w
+309	slope	30	30	0.0	0.0	5	2	1004	1	triangle_f_02:n:0.25:-0.25:0:w blockOutline_14:m:0:0:0:w
+311	slope	60	30	0.5	0.0	5	2	1004	1	triangle_f_04:n:0.75:-0.25:0:w blockOutline_15:m:0.5:0:0:w
+315	slope	30	30	0.0	0.0	5	2	1004	1	triangle_f_02:n:0:0:0:w blockOutline_14:m:0:0:0:w
+317	slope	60	30	0.0	0.0	5	2	1004	1	triangle_f_04:n:0.5:0:0:w blockOutline_15:m:0:0:0:w
+321	slope	30	30	0.0	0.0	5	2	1004	1	triangle_g_02:n:0:0:0:w blockOutline_14:m:0:0:0:w
+323	slope	60	30	0.0	0.0	5	2	1004	1	triangle_g_04:n:0.5:0:0:w blockOutline_15:m:0:0:0:w
+324	deco	31	31	0.0	0.0	1	-7	1004	1	triangle_g_square_01:n:0:0:0:w
+325	deco	31	31	0.0	0.0	1	-7	1004	1	triangle_g_square_02:n:0:0:0:w
+326	slope	30	30	0.0	0.0	5	2	1004	1	triangle_h_01:m:0:0:0:w
+327	slope	60	30	0.0	0.0	5	2	1004	1	triangle_h_02:m:0:0:0:w
+328	deco	22	22	-4.75	4.75	5	2	1004	1	triangle_h_square_01:m:-4.25:3.25:0:w
+329	deco	43	22	-9.0	4.75	5	2	1004	1	triangle_h_square_02:m:-8.5:3.75:0:w
+331	slope	30	30	0.0	0.0	5	2	1004	1	lighttriangle_01_02_color:d:0:0:0:w blockOutline_14:m:0:0:0:w
+333	slope	60	30	0.0	0.0	5	2	1004	1	lighttriangle_01_04_color:d:0:0:0:w blockOutline_15:m:0:0:0:w
+337	slope	30	30	0.0	0.0	5	2	1004	1	lighttriangle_02_02_color:d:0:0:0:w blockOutline_14:m:0:0:0:w
+339	slope	60	30	0.0	0.0	5	2	1004	1	lighttriangle_02_04_color:d:0:0:0:w blockOutline_15:m:0:0:0:w
+343	slope	30	30	0.0	0.0	5	2	1004	1	lighttriangle_03_02_color:d:0:0:0:w blockOutline_14:m:0:0:0:w
+345	slope	60	30	0.0	0.0	5	2	1004	1	lighttriangle_03_04_color:d:0.5:0:0:w blockOutline_15:m:0:0:0:w
+349	deco	26	26	2.75	-2.75	5	2	1004	1	lighttriangle_04_02_color:d:2.75:-2.75:0:w blockOutline_16:m:0:1:0:w
+351	slope	60	30	2.75	-1.5	5	2	1004	1	lighttriangle_04_04_color:d:2.75:-1.5:0:w blockOutline_17:m:0:-0.75:0:w
+353	slope	30	30	0.0	0.0	5	2	1004	1	lighttriangle_05_02_color:d:0:0:0:w blockOutline_14:m:0:0:0:w
+355	slope	60	30	0.0	0.0	5	2	1004	1	lighttriangle_05_04_color:d:0.5:0:0:w blockOutline_15:m:0:0:0:w
+358	deco	31	31	0.0	0.0	1	-7	1004	1	triangle_g_square_03:n:0:0:0:w
+363	hazard	34	34	0.25	1.25	5	1	1004	1	pit_01_slope_01:k:-1.75:2.25:-45:w
+364	hazard	61	38	0.0	2.25	5	1	1004	1	pit_01_slope_02:k:3:6.25:-26.6:w
+365	hazard	31	15	0.0	6.25	5	1	1004	1	pit_01_low:k:0:6.25:0:w
+366	hazard	36	36	-2.25	2.75	5	1	1004	1	pit_04_slope_01:k:-2.25:2.75:-45:w
+367	hazard	64	37	-0.25	2.0	5	1	1004	1	pit_04_slope_02:k:-0.25:2:-26.6:w
+368	hazard	31	10	0.0	0.0	5	1	1004	1	pit_04_low:k:0:0:0:w
+369	solid	30	16	0.0	0.0	5	2	1004	1	plank_01_color:k:0:0.5:0:w blockOutline_12:m:0:0.5:0:w
+370	solid	30	16	0.0	0.0	5	2	1004	1	plank_01_color:k:-1:0.5:0:w blockOutline_13:m:0:0.5:0:w
+371	slope	30	30	0.5	-0.25	5	2	1004	1	plank_01_slope_01_color:k:4:-3.5:-45:w plank_01_slope_01:m:0:-7:-45:w
+372	slope	60	30	0.0	0.0	5	2	1004	1	plank_01_slope_02_color:k:-1.5:-7.5:-26.57:w plank_01_slope_02:m:-3.5:-8:-26.57:w
+373	deco	14	14	-0.25	0.0	5	2	1004	1	plank_01_square_01_color:k:-0.5:0.5:0:w plank_01_square_01:m:0:0:0:w
+374	deco	27	15	0.0	0.0	5	2	1004	1	plank_01_square_02_color:k:0:0:0:w plank_01_square_02:m:1.5:0:0:w
+375	deco	26	68	0.0	34.5	3	9	1007	1	d_rotatingBall_01:m:0:34.5:0:w
+376	deco	19	50	0.0	25.25	3	9	1007	1	d_rotatingBall_02:m:0:26.25:0:w
+377	deco	20	40	0.0	15.0	3	9	1007	1	d_rotatingBall_03:m:0:14.5:0:w
+378	deco	15	27	0.0	10.0	3	9	1007	1	d_rotatingBall_04:m:0:9.5:0:w
+392	hazard	14	13	0.0	-0.5	5	2	1004	1	spike_04:m:0:-1:0:w
+393	deco	14	13	0.0	-0.5	1	-6	1004	1	spike_04:k:0:-1:0:w
+394	deco	81	71	0.0	0.0	3	9	1007	1	d_geometric_01:m:0:0:0:q
+395	deco	50	43	0.0	0.0	3	9	1007	1	d_geometric_02:m:0:0:0:w
+396	deco	24	21	0.0	0.0	3	9	1007	1	d_geometric_03:m:0:0:0:w
+397	saw	84	86	0.0	0.0	5	1	1004	1	darkblade_01:k:0:0:0:q darkblade_01_color:m:0:0:0:w
+398	saw	64	56	0.0	0.0	5	1	1004	1	darkblade_02:k:0:0:90:w darkblade_02_color:m:0:0:0:w
+399	saw	44	44	0.0	0.0	5	1	1004	1	darkblade_03:k:0:0:0:w darkblade_03_color:m:0:0:0:w
+405	deco	31	27	0.0	0.0	3	9	1007	1	d_ball_09:m:0:0:0:w
+406	deco	14	14	0.0	0.0	3	1	1007	1	d_grass_01:m:0:0:0:w
+407	deco	12	9	0.0	0.0	3	1	1007	1	d_grass_02:m:0:0.5:0:w
+408	deco	6	7	0.0	0.0	3	1	1007	1	d_grass_03:m:0:-0.5:0:w
+409	deco	16	31	-0.75	0.0	3	9	1007	1	d_link_b_01:m:0.25:0:0:w d_link_b_01_color:m:0.25:0:0:w
+410	deco	22	22	4.5	-4.5	3	9	1007	1	d_link_b_02:m:4:-4:0:w d_link_b_02_color:m:0.5:0:0:w
+411	deco	31	22	0.0	-4.5	3	9	1007	1	d_link_b_03:m:0:-4:0:w d_link_b_03_color:m:0:-0.5:0:w
+412	deco	31	31	0.0	0.0	3	9	1007	1	d_link_b_04:m:0:0:0:w d_link_b_04_color:m:0:0:0:w
+413	deco	14	22	0.0	-4.5	3	9	1007	1	d_link_b_05:m:0:-4:0:w d_link_b_05_color:m:0:-0.5:0:w
+414	deco	14	14	-0.5	0.0	3	1	1007	1	d_grass_04:m:0.5:-0.5:0:w
+419	deco	31	26	0.0	-0.5	3	9	1007	1	d_spikeWave_01:m:0:-0.5:0:w
+420	deco	31	23	0.0	-0.5	3	9	1007	1	d_spikeWave_02:m:0:0:0:w
+421	deco	31	14	0.0	-0.75	5	1	1004	1	pit_05:k:0:-1:0:w
+422	deco	31	10	0.0	0.0	5	1	1004	1	pit_05_02:k:0:0.5:0:w
+446	hazard	31	18	0.0	0.0	5	1	1004	1	pit_06:k:0:0:0:w
+447	hazard	26	18	0.0	0.0	5	1	1004	1	pit_06_2:k:0:0:0:w
+448	deco	31	25	0.0	0.0	3	9	1007	1	d_pit06wave_01:m:0:0.5:0:w
+449	deco	24	21	0.0	-2.0	3	9	1007	1	d_pit06wave_02:m:0.5:-1.5:0:w
+450	deco	49	61	0.0	0.0	3	9	1007	1	d_pillar_01:m:0:0:0:w
+451	deco	37	39	0.0	0.0	3	9	1007	1	d_pillar_02:m:0:0.5:0:w
+452	deco	27	23	0.0	0.0	3	9	1007	1	d_pillar_03:m:0:0:0:w
+453	deco	14	31	0.0	0.0	3	9	1004	1	d_link_c_01:m:0:0:0:w d_link_c_01_color:m:0:0:0:w
+454	deco	22	22	4.5	-4.5	3	9	1004	1	d_link_c_02:m:4:-4:0:w d_link_c_02_color:m:0:0:0:w
+455	deco	31	22	0.0	-4.5	3	9	1004	1	d_link_c_03:m:0:-4:0:w d_link_c_03_color:m:0:0:0:w
+456	deco	31	31	0.0	0.0	3	9	1004	1	d_link_c_04:m:0:0:0:w d_link_c_04_color:m:0:0:0:w
+457	deco	30	30	0	0	3	9	1007	1	d_link_c_05:m:0:0:0:w d_link_c_05_color:m:0:0:0:w
+458	hazard	14	13	0.0	0.0	5	2	1004	1	colorSpike_04_color:d:0.5:-0.5:0:w colorSpike_04:m:0:-0.5:0:w
+459	hazard	14	13	0.0	0.0	5	2	1004	1	invis_spike_04:m:0:0:0:w
+460	deco	30	45	0.0	0.0	3	10	1007	1	d_arrow_02:m:0:0:0:w
+461	deco	27	31	-0.5	0.0	3	9	1	1	d_thorn_01:m:0:0:0:w
+462	deco	18	32	-0.5	-0.5	3	9	1	1	d_thorn_02:m:0.5:-0.5:0:w
+463	deco	20	30	-0.5	-0.5	3	9	1	1	d_thorn_03:m:-0.5:0:0:w
+464	deco	18	21	-0.5	0.0	3	9	1	1	d_thorn_04:m:0:0:0:w
+465	deco	13	18	0.25	0.0	3	9	1	1	d_thorn_05:m:0.75:0:0:w
+466	deco	48	47	0.5	-0.5	3	9	1	1	d_thorn_06:m:0.5:0:0:w
+467	solid	30	30	0.0	0.0	5	2	1004	1	blockOutline_01:m:0:0:0:w
+468	solid	30	2	0.0	0.0	5	2	1004	1	blockOutline_02:m:0:0:0:w
+469	solid	30	30	0.0	0.0	5	2	1004	1	blockOutline_03:m:0:0:0:w
+470	solid	30	30	0.0	0.0	5	2	1004	1	blockOutline_04:m:0:0:0:w
+471	solid	30	30	0.0	0.0	5	2	1004	1	lightsquare_01_07:m:0:0:0:w
+472	solid	2	2	-14.5	14.5	5	2	1004	1	blockOutlineOuter1_01:m:-14:14:0:w
+473	solid	2	2	-14.5	14.5	5	2	1004	1	blockOutline_07:m:-14:14:0:w
+474	solid	4	2	-13.5	14.5	5	2	1004	1	blockOutline_08:m:-13.5:14:0:w
+475	solid	30	2	0.0	0.0	5	2	1004	1	blockOutline_09:m:0:-0.5:0:w
+476	deco	31	31	0.0	0.0	1	-7	1004	1	block001_01:n:0:0:0:w
+477	deco	31	31	0.0	0.0	1	-7	1	1	block001_02:n:0:0:0:w block001_02_color:m:0:0:0:w
+478	deco	31	31	0.0	0.0	1	-7	1	1	block001_03:n:0:0:0:w block001_03_color:m:0:-5.25:0:w
+479	deco	31	31	0.0	0.0	1	-7	1	1	block001_04:n:0:0:0:w block001_04_color:m:5.25:-5.25:0:w
+480	deco	31	31	0.0	0.0	1	-7	1	1	block001_05:n:0:0:0:w block001_05_color:m:0:0:0:w
+481	deco	31	31	0.0	0.0	1	-7	1	1	block001_06:n:0:0:0:w block001_06_color:m:0:-5.25:0:w
+482	deco	31	31	0.0	0.0	1	-7	1	1	block001_07:n:0:0:0:w block001_07_color:m:0:0:0:w
+483	slope	30	30	0.0	0.0	5	2	1	1	block001_slope_01_color:d:4.5:-4.5:0:w block001_slope_01:n:0:0:0:w blockOutline_14:m:0:0:0:w
+484	slope	60	30	0.5	0.0	5	2	1004	1	block001_slope_02_color:d:7.25:-5.25:0:w block001_slope_02:n:0.75:0:0:w blockOutline_15:m:0.5:0:0:w
+485	deco	31	31	0.0	0.0	1	-7	1004	1	block002_01:n:0:0:0:w block002_01_color:m:0:0:0:w
+486	deco	31	31	0.0	0.0	1	-7	1004	1	block002_05:n:0:0:0:w block002_02_color:m:0:0:0:w
+487	deco	31	31	0.0	0.0	1	-7	1004	1	block002_03:n:0:0:0:w block002_03_color:m:0:0:0:w
+488	deco	31	31	0.0	0.0	1	-7	1004	1	block002_04:n:0:0:0:w block002_04_color:m:0:0:0:w
+489	deco	31	31	0.0	0.0	1	-7	1004	1	block002_04:n:0:0:0:w block002_05_color:m:0:0:0:w
+490	deco	31	31	0.0	0.0	1	-7	1004	1	block002_06:n:0:0:0:w block002_06_color:m:0:0:0:w
+491	deco	31	31	0.0	0.0	1	-7	1004	1	block002_06:n:0:0:0:w block002_07_color:m:0:0:0:w
+492	slope	30	30	0.0	0.0	5	2	1004	1	block002_slope_01_color:d:0:0:0:w block002_slope_01:n:4:-4:0:w blockOutline_14:m:0:0:0:w
+493	slope	60	30	0.5	0.0	5	2	1004	1	block002_slope_02_color:d:0.5:0:0:w block002_slope_02:n:4.75:-2.25:0:w blockOutline_15:m:0.5:0:0:w
+494	deco	23	45	0.0	0.0	3	10	1007	1	d_arrow_03:m:0:0:0:w
+495	deco	41	41	0.0	0.0	3	10	1007	1	d_largeSquare_01:m:0:0:0:w
+496	deco	41	41	0.0	0.0	3	10	1007	1	d_largeSquare_02:m:0:0:0:w
+497	deco	51	51	0.0	0.0	3	10	1007	1	d_circle_02:m:0:0:0:w
+498	deco	11	22	0.0	0.0	3	9	1004	1	d_03_chain_01:m:0:0:0:w
+499	deco	25	13	0.0	0.0	3	9	1004	1	d_03_chain_02:m:0.5:0.5:0:w
+500	deco	31	16	0.0	-0.5	3	9	1004	1	d_swirve_03:m:0:-0.5:0:w
+501	deco	24	24	-3.5	-3.5	3	9	1004	1	d_swirve_04:m:-3.5:-3.5:0:w
+502	deco	31	31	0.0	0.0	1	-7	1004	1	square_09:n:0:0:0:w
+503	deco	31	18	0.0	-1.75	3	9	1	1	d_gradient_01:m:-0.5:-0.5:0:w
+504	deco	18	18	1.75	-1.75	3	9	1	1	d_gradient_02:m:0.5:-0.5:0:w
+505	deco	31	31	0.0	0.0	3	9	1	1	d_gradient_03:m:0.5:-0.5:0:w
+506	deco	32	11	0.0	0.0	3	-6	1003	1	persp_outline_01:m:0:0.5:0:w
+507	deco	32	2	0.0	4.5	3	-6	1003	1	persp_outline_02:m:0:4.5:0:w
+508	deco	16	2	0.0	4.5	3	-6	1003	1	persp_outline_03:m:0:4.5:0:w
+509	deco	11	12	-0.25	-0.75	3	-6	1003	1	persp_outline_04:m:0:1:0:w
+510	deco	16	16	2.5	2.5	3	-6	1003	1	persp_outline_05:m:1.5:2:0:w
+511	deco	12	11	0.0	0.5	3	-6	1003	1	persp_outline_06:m:0:1:0:w
+512	deco	16	11	0.0	0.0	3	-6	1003	1	persp_outline_07:m:0:0:0:w
+513	deco	62	32	-4.75	4.5	3	-6	1003	1	blockOutline_15:m:-4:5.5:0:w
+514	deco	32	32	-4.75	4.0	3	-6	1003	1	blockOutline_14:m:-5:4.5:0:w
+515	deco	31	11	0.5	0.0	1	-7	1004	1	persp_blockb_02:n:-7.5:0:0:w persp_blockb_01:n:7.5:0:0:w
+516	deco	32	11	0.0	0.0	1	-7	1004	1	persp_blockb_01:n:-7.5:0:0:w persp_blockb_01:n:7.5:0:0:w
+517	deco	16	11	0.0	0.0	1	-7	1004	1	persp_blockb_01:n:0:0:0:w
+518	deco	10	10	0.0	0.0	1	-7	1004	1	persp_blockb_03:n:0:0:0:w persp_blockb_03:n:0:0:180:w
+519	deco	16	16	0.0	0.0	1	-7	1004	1	persp_blockb_02:n:0:-2.5:0:w persp_blockb_02:n:-2.5:0:90:f
+520	deco	10	10	0.0	0.0	1	-7	1004	1	persp_blockb_03:n:0:0:0:w
+521	deco	15	11	0.5	0.0	1	-7	1004	1	persp_blockb_02:n:0.5:0:0:w
+522	deco	71	40	0.0	-0.25	1	-7	1004	1	persp_blockb_05:n:-22.5:-11.25:0:w persp_blockb_05:n:-7.5:-3.75:0:w persp_blockb_05:n:7.5:3.75:0:w persp_blockb_05:n:22.5:11.25:0:w
+523	deco	41	41	0.0	0.0	1	-7	1004	1	persp_blockb_04:n:-10:-10:0:w persp_blockb_04:n:0:0:0:w persp_blockb_04:n:10:10:0:w
+524	deco	31	11	0.5	0.0	1	-7	1004	1	persp_blockc_02:n:-7.5:0:0:w persp_blockc_01:n:7.5:0:0:w
+525	deco	32	11	0.0	0.0	1	-7	1004	1	persp_blockc_01:n:-7.5:0:0:w persp_blockc_01:n:7.5:0:0:w
+526	deco	16	11	0.0	0.0	1	-7	1004	1	persp_blockc_01:n:0:0:0:w
+527	deco	11	11	0.0	0.0	1	-7	1004	1	persp_blockc_03:n:0:0:0:w persp_blockc_03:n:0:0:90:f
+528	deco	16	16	0.0	0.0	1	-7	1004	1	persp_blockc_02:n:0:-2.5:0:w persp_blockc_02:n:-2.5:0:90:f
+529	deco	11	11	0.0	0.0	1	-7	1004	1	persp_blockc_03:n:0:0:0:w
+530	deco	15	11	0.5	0.0	1	-7	1004	1	persp_blockc_02:n:0.5:0:0:w
+531	deco	71	40	0.0	-0.25	1	-7	1004	1	persp_blockc_05:n:-22.5:-11.25:0:w persp_blockc_05:n:-7.5:-3.75:0:w persp_blockc_05:n:7.5:3.75:0:w persp_blockc_05:n:22.5:11.25:0:w
+532	deco	41	41	0.0	0.0	1	-7	1004	1	persp_blockc_04:n:-10:-10:0:w persp_blockc_04:n:0:0:0:w persp_blockc_04:n:10:10:0:w
+533	deco	31	11	0.0	0.0	1	-7	1004	1	persp_blockd_02:n:-7.5:0:0:w persp_blockd_01:n:7.5:0:0:w
+534	deco	31	11	0.0	0.0	1	-7	1004	1	persp_blockd_01:n:-7.5:0:0:w persp_blockd_01:n:7.5:0:0:w
+535	deco	16	11	0.0	0.0	1	-7	1004	1	persp_blockd_01:n:0:0:0:w
+536	deco	11	11	0.0	0.0	1	-7	1004	1	persp_blockd_03:n:0:0:0:w persp_blockd_03:n:0:0:180:w
+537	deco	16	16	0.0	0.0	1	-7	1004	1	persp_blockd_02:n:0:-2.5:0:w persp_blockd_02:n:-2.5:0:90:f
+538	deco	11	11	0.0	0.0	1	-7	1004	1	persp_blockd_03:n:0:0:0:w
+539	deco	16	11	0.0	0.0	1	-7	1004	1	persp_blockd_02:n:0:0:0:w
+540	deco	71	40	0.0	-0.75	1	-7	1004	1	persp_blockd_05:n:-22.5:-11.25:0:w persp_blockd_05:n:-7.5:-3.75:0:w persp_blockd_05:n:7.5:3.75:0:w persp_blockd_05:n:22.5:11.25:0:w
+541	deco	41	41	0.0	0.0	1	-7	1004	1	persp_blockd_04:n:-10:-10:0:w persp_blockd_04:n:0:0:0:w persp_blockd_04:n:10:10:0:w
+542	deco	31	11	0.0	0.0	1	-7	1004	1	persp_blocke_02:n:-7.5:0:0:w persp_blocke_01:n:7.5:0:0:w
+543	deco	31	11	0.0	0.0	1	-7	1004	1	@:k:0:0:0:w
+544	deco	16	11	0.0	0.0	1	-7	1004	1	persp_blocke_01:n:0:0:0:w
+545	deco	11	11	0.0	0.0	1	-7	1004	1	persp_blocke_03:n:0:0:0:w persp_blocke_03:n:0:0:180:w
+546	deco	16	16	0.0	0.0	1	-7	1004	1	persp_blocke_02:n:0:-2.5:0:w persp_blocke_02:n:-2.5:0:90:f
+547	deco	11	11	0.0	0.0	1	-7	1004	1	persp_blocke_03:n:0:0:0:w
+548	deco	16	11	0.0	0.0	1	-7	1004	1	persp_blocke_02:n:0:0:0:w
+549	deco	71	42	0.0	-0.25	1	-7	1004	1	persp_blocke_05:n:-22.5:-11.25:0:w persp_blocke_05:n:-7.5:-3.75:0:w persp_blocke_05:n:7.5:3.75:0:w persp_blocke_05:n:22.5:11.25:0:w
+550	deco	41	41	0.0	0.0	1	-7	1004	1	persp_blocke_04:n:-10:-10:0:w persp_blocke_04:n:0:0:0:w persp_blocke_04:n:10:10:0:w
+551	deco	31	11	0.0	0.0	1	-7	1004	1	persp_blockf_02:n:-7.5:0:0:w persp_blockf_01:n:7.5:0:0:w
+552	deco	31	11	0.0	0.0	1	-7	1004	1	persp_blockf_01:n:-7.5:0:0:w persp_blockf_01:n:7.5:0:0:w
+553	deco	16	11	0.0	0.0	1	-7	1004	1	persp_blockf_01:n:0:0:0:w
+554	deco	12	12	0.0	0.0	1	-7	1004	1	persp_blockf_03:n:0:0:0:w persp_blockf_03:n:0:0:90:f
+555	deco	16	16	0.0	0.0	1	-7	1004	1	persp_blockf_02:n:0:-2.5:0:w persp_blockf_02:n:-2.5:0:90:f
+556	deco	11	11	0.0	0.0	1	-7	1004	1	persp_blockf_03:n:0:0:0:w
+557	deco	16	11	0.0	0.0	1	-7	1004	1	persp_blockf_02:n:0:0:0:w
+558	deco	72	40	0.25	-0.75	1	-7	1004	1	persp_blockf_05:n:-22.5:-11.25:0:w persp_blockf_05:n:-7.5:-3.75:0:w persp_blockf_05:n:7.5:3.75:0:w persp_blockf_05:n:22.5:11.25:0:w
+559	deco	41	41	0.5	-0.5	1	-7	1004	1	persp_blockf_04:n:-10:-10:0:w persp_blockf_04:n:0:0:0:w persp_blockf_04:n:10:10:0:w
+560	deco	31	11	0.0	0.0	1	-7	1004	1	persp_blockg_01:n:8:0:0:w persp_blockg_02:n:-7.5:0:0:w
+561	deco	31	11	0.0	0.0	1	-7	1004	1	persp_blockg_01:n:8:0:0:w persp_blockg_01:n:-8:0:0:w
+562	deco	16	11	0.0	0.0	1	-7	1004	1	persp_blockg_01:n:0:0:0:w
+563	deco	11	11	0.0	0.0	1	-7	1004	1	persp_blockg_03:n:0:0:0:w persp_blockg_03:n:0:0:90:f
+564	deco	16	16	0.0	0.0	1	-7	1004	1	persp_blockg_02:n:0:-2.5:0:w persp_blockg_02:n:-2.5:0:90:f
+565	deco	11	11	0.0	0.0	1	-7	1004	1	persp_blockg_03:n:0:0:0:w
+566	deco	16	11	0.0	0.0	1	-7	1004	1	persp_blockg_02:n:0:0:0:w
+567	deco	71	40	0.0	-0.25	1	-7	1004	1	persp_blockg_05:n:-22.5:-11.25:0:w persp_blockg_05:n:-7.5:-3.75:0:w persp_blockg_05:n:7.5:3.75:0:w persp_blockg_05:n:22.5:11.25:0:w
+568	deco	41	41	0.0	0.0	1	-7	1004	1	persp_blockg_04:n:-10:-10:0:w persp_blockg_04:n:0:0:0:w persp_blockg_04:n:10:10:0:w
+569	deco	31	11	0.0	0.0	1	-7	1004	1	persp_blockh_01:m:7.5:0:0:w persp_blockh_02:m:-7.5:0:0:w
+570	deco	31	11	0.0	0.0	1	-7	1004	1	persp_blockh_01:m:7.5:0:0:w persp_blockh_01:m:-7.5:0:0:w
+571	deco	16	11	0.0	0.0	1	-7	1004	1	persp_blockh_01:m:0:0:0:w
+572	deco	11	11	0.0	0.0	1	-7	1004	1	persp_blockh_03:m:0:0.5:0:w persp_blockh_03:m:0:0:90:f
+573	deco	16	16	0.0	0.0	1	-7	1004	1	persp_blockh_02:m:0:-2.5:0:w persp_blockh_02:m:-2.5:0:90:f
+574	deco	11	11	0.0	0.0	1	-7	1004	1	persp_blockh_03:m:0:0:0:w
+575	deco	16	11	0.0	0.0	1	-7	1004	1	persp_blockh_02:m:0:0:0:w
+576	deco	71	40	0.0	-0.25	1	-7	1004	1	persp_blockh_05:m:-22.5:-11.75:0:w persp_blockh_05:m:-7.5:-4.25:0:w persp_blockh_05:m:7.5:3.25:0:w persp_blockh_05:m:22.5:10.75:0:w
+577	deco	41	40	-0.25	-0.5	1	-7	1004	1	persp_blockh_04:m:9.5:10:0:w persp_blockh_04:m:-0.5:0:0:w persp_blockh_04:m:-10.5:-10:0:w
+623	deco	31	11	0.0	0.0	1	-7	1004	1	persp_block001_02:n:-7.5:0:0:w persp_block001_01:n:7.5:0:0:w
+624	deco	31	11	0.0	0.0	1	-7	1004	1	persp_block001_01:n:-7.5:0:0:w persp_block001_01:n:7.5:0:0:w
+625	deco	16	11	0.0	0.0	1	-7	1004	1	persp_block001_01:n:0:0:0:w
+626	deco	11	11	0.0	0.0	1	-7	1004	1	persp_block001_03:n:0:0:0:w persp_block001_03:n:0:0:90:f
+627	deco	16	16	0.0	0.0	1	-7	1004	1	persp_block001_02:n:0:-2.5:0:w persp_block001_02:n:-2.5:0:90:f
+628	deco	11	11	0.0	0.0	1	-7	1004	1	persp_block001_03:n:0:0:0:w
+629	deco	16	11	0.0	0.0	1	-7	1004	1	persp_block001_02:n:0:0:0:w
+630	deco	71	40	0.0	-0.25	1	-7	1004	1	persp_block001_05:n:-22.5:-11.25:0:w persp_block001_05:n:-7.5:-3.75:0:w persp_block001_05:n:7.5:3.75:0:w persp_block001_05:n:22.5:11.25:0:w
+631	deco	41	41	0.0	0.0	1	-7	1004	1	persp_block001_04:n:-10:-10:0:w persp_block001_04:n:0:0:0:w persp_block001_04:n:10:10:0:w
+632	deco	31	11	0.0	0.0	1	-7	1004	1	persp_block002_02:n:-7.5:0:0:w persp_block002_01:n:7.5:0:0:w
+633	deco	31	11	0.0	0.0	1	-7	1004	1	persp_block002_01:n:-7.5:0:0:w persp_block002_01:n:7.5:0:0:w
+634	deco	16	11	0.0	0.0	1	-7	1004	1	persp_block002_01:n:0:0:0:w
+635	deco	11	11	0.0	0.0	1	-7	1004	1	persp_block002_03:n:0:0:0:w persp_block002_03:n:0:0:90:f
+636	deco	16	16	0.0	0.0	1	-7	1004	1	persp_block002_02:n:0:-2.5:0:w persp_block002_02:n:-2.5:0:90:f
+637	deco	11	11	0.0	0.0	1	-7	1004	1	persp_block002_03:n:0:0:0:w
+638	deco	16	11	0.0	0.0	1	-7	1004	1	persp_block002_02:n:0:0:0:w
+639	deco	71	40	0.0	-0.25	1	-7	1004	1	persp_block002_05:n:-22.5:-11.25:0:w persp_block002_05:n:-7.5:-3.75:0:w persp_block002_05:n:7.5:3.75:0:w persp_block002_05:n:22.5:11.25:0:w
+640	deco	41	41	0.0	0.0	1	-7	1004	1	persp_block002_04:n:-10:-10:0:w persp_block002_04:n:0:0:0:w persp_block002_04:n:10:10:0:w
+641	deco	31	31	0.0	0.0	1	-7	1004	1	block003_part03:n:0:8:0:w block003_part02:n:-8:-8:270:w block003_part02:n:8:-8:180:w block003_color_02:m:0:-3.5:0:w
+642	deco	31	31	0.0	0.0	1	-7	1004	1	block003_part04:n:0:0:0:w block003_part02:n:8:-8:180:w block003_color_03:m:3.5:-3.5:0:w
+643	deco	31	31	0.0	0.0	1	-7	1004	1	block003_part06:n:0:0:0:w block003_color_04:m:0:-3.5:0:w
+644	deco	31	31	0.0	0.0	1	-7	1004	1	block003_part05:n:0:0:-90:f block003_color_05:m:0:0:-90:f
+645	deco	31	31	0.0	0.0	1	-7	1004	1	block003_part06:n:0:0:180:f block003_color_06:m:0:0:180:f
+646	deco	31	31	0.0	0.0	1	-7	1004	1	block003_part03:n:8:0:90:w block003_part02:n:-7.5:3:180:f block003_part02:n:-8:-8:180:f block003_color_02:m:-3.5:0:90:w
+647	deco	31	31	0.0	0.0	1	-7	1004	1	block003_part02:n:-8:8:-90:f block003_part02:n:8:8:0:f block003_part02:n:-8:-8:-90:w block003_part02:n:8:-8:180:w block003_color_01:m:0:0:0:w
+648	deco	31	31	0.0	0.0	1	-7	1004	1	block003_part01:n:-8:8:0:w block003_part02:n:8:8:0:f block003_part02:n:-8:-8:-90:w block003_part02:n:8:-8:180:w block003_color_01:m:0:0:0:w
+649	deco	31	31	0.0	0.0	1	-7	1004	1	block003_part01:n:-8:8:0:w block003_part01:n:8:8:0:f block003_part02:n:-8:-8:-90:w block003_part02:n:8:-8:180:w block003_color_01:m:0:0:0:w
+650	deco	31	31	0.0	0.0	1	-7	1004	1	block003_part05:n:0:0:0:w
+651	slope	30	30	0.0	0.0	5	2	1004	1	block003_slope_01_color:d:6.75:-6.75:0:w block003_slope_01:n:0:0:0:w blockOutline_14:m:0:0:0:w
+652	slope	60	30	0.5	0.0	5	2	1004	1	block003_slope_02_color:d:7.25:-3.5:0:w block003_slope_02:n:0.75:0:0:w blockOutline_15:m:0.5:0:0:w
+653	deco	16	16	0.0	0.0	1	-7	1004	1	d_block04_piece01:m:0:0:0:w
+654	deco	16	16	0.0	0.0	1	-7	1004	1	square_f_brick02:m:0.5:-0.5:0:w
+655	deco	31	16	0.0	0.0	1	-7	1004	1	d_block04_piece03:m:0:0:0:w
+656	deco	31	16	0.0	0.0	1	-7	1004	1	d_block04_piece04:m:0:0:0:w
+657	deco	16	16	0.0	0.0	1	-7	1004	1	d_block04_piece05:m:0:0:0:w
+658	deco	31	31	0.0	0.0	1	-7	1004	1	d_block04_piece06:m:0:0:0:w
+659	deco	31	31	0.0	0.0	1	-7	1004	1	block005_slope_square_03:m:0:0:0:w
+660	deco	33	84	0.75	-0.25	5	10	1004	1	portal_13_back:b:0.75:-0.25:0:w portal_13_front:n:0.75:-0.25:0:w
+661	solid	16	16	0.0	0.0	5	2	1004	1	blockOutline_10:m:0:0:0:w
+662	solid	30	16	0.0	0.0	5	2	1004	1	blockOutline_11:m:0:0:0:w
+663	solid	30	16	0.0	0.0	5	2	1004	1	blockOutline_12:m:0:0:0:w
+664	solid	30	16	0.0	0.0	5	2	1004	1	blockOutline_13:m:0:0:0:w
+665	slope	30	30	0.0	0.0	5	2	1004	1	blockOutline_14:m:0:0:0:w
+666	slope	60	30	0.5	0.0	5	2	1004	1	blockOutline_15:m:0.5:0:0:w
+667	hazard	31	16	0.0	0.0	5	1	1004	1	pit_07:k:0:0:0:w
+668	deco	31	16	0.0	0.0	1	-7	1004	1	d_pixelArt01_001:s:0:0:0:w
+669	deco	31	31	0.0	0.0	1	-7	1004	1	d_pixelArt01_002:s:0:0:0:w
+670	deco	8	8	0.0	0.0	1	-7	1004	1	d_pixelArt01_003:s:0:0:0:w
+671	deco	21	31	0.0	0.0	1	-7	1004	1	d_pixelArt01_004:s:0:0:0:w
+672	deco	31	31	0.0	0.0	1	-7	1004	1	d_pixelArt01_005:s:0:0:0:w
+673	slope	30	30	0.0	0.0	5	2	1004	1	gdh_platform1_13:m:8:-7.5:0:w gdh_03_1_o6:m:0:0:0:w
+674	slope	60	30	0.5	0.0	5	2	1004	1	invis_triangle_04:m:0:0:0:w
+675	saw	81	81	0.0	0.0	5	1	1004	1	blackCogwheel_01_color:k:0:0:0:q blackCogwheel_01:m:0:0:0:q
+676	saw	53	54	0.0	0.0	5	1	1004	1	blackCogwheel_02_color:k:0:0:0:w blackCogwheel_02:m:0:0:0:w
+677	saw	40	40	0.0	0.0	5	1	1004	1	blackCogwheel_03_color:k:0:0:0:w blackCogwheel_03:m:0:0:0:w
+678	saw	79	80	0.0	0.0	5	1	1004	1	lightBlade_01:m:0:0:0:q lightBlade_01_color:d:0:0:0:q
+679	saw	53	55	0.0	0.0	5	1	1004	1	lightBlade_02_color:d:0:0:0:w lightBlade_02:m:0:0:0:w
+680	saw	37	37	0.0	0.0	5	1	1004	1	lightBlade_03_color:d:0:0:0:w lightBlade_03:m:0:0:0:w
+681	deco	31	31	0.0	0.0	1	-7	1004	1	triangle_a_02:n:0:0:0:w
+682	deco	61	31	0.5	0.0	1	-7	1004	1	triangle_a_04:n:0.5:0:0:w
+683	deco	31	31	0.0	0.0	1	-7	1004	1	triangle_c_02:n:0:0:0:w
+684	deco	60	31	1.0	0.0	1	-7	1004	1	triangle_c_04:n:1:0:0:w
+685	deco	26	26	2.75	-2.75	1	-7	1004	1	triangle_d_02:n:2.75:-2.75:0:w
+686	deco	56	28	3.25	-1.5	1	-7	1004	1	triangle_d_04:n:3.25:-1.5:0:w
+687	deco	31	31	0.0	0.0	3	10	1004	1	triangle_f_02:n:0:0:0:w
+688	deco	61	31	0.5	0.0	3	10	1004	1	triangle_f_04:n:0.5:0:0:w
+689	deco	31	31	0.0	0.0	1	-7	1004	1	triangle_f_02:n:0:0:0:w
+690	deco	60	31	1.0	0.0	1	-7	1004	1	triangle_f_04:n:1:0:0:w
+691	deco	31	31	0.0	0.0	1	-7	1004	1	triangle_g_02:n:0:0:0:w
+692	deco	60	31	0.5	0.0	1	-7	1004	1	triangle_g_04:n:0.5:0:0:w
+693	deco	31	31	0.0	0.0	1	-7	1004	1	lighttriangle_01_02_color:m:0:0:0:w
+694	deco	61	31	0.5	0.0	1	-7	1004	1	lighttriangle_01_04_color:m:0.5:0:0:w
+695	deco	31	31	0.0	0.0	1	-7	1004	1	lighttriangle_02_02_color:m:0:0:0:w
+696	deco	61	31	0.5	0.0	1	-7	1004	1	lighttriangle_02_04_color:m:0.5:0:0:w
+697	deco	31	31	0.0	0.0	1	-7	1004	1	lighttriangle_03_02_color:m:0:0:0:w
+698	deco	60	31	1.0	0.0	1	-7	1004	1	lighttriangle_03_04_color:m:1:0:0:w
+699	deco	26	26	2.75	-2.75	1	-7	1004	1	lighttriangle_04_02_color:m:2.25:-2.25:0:w
+700	deco	56	28	3.25	-1.5	1	-7	1004	1	lighttriangle_04_04_color:m:2.75:-1:0:w
+701	deco	31	31	0.0	0.0	1	-7	1004	1	lighttriangle_05_02_color:m:0:0:0:w
+702	deco	60	31	1.0	0.0	1	-7	1004	1	lighttriangle_05_04_color:m:1:0:0:w
+703	deco	31	31	0.0	0.0	1	-7	1004	1	block001_slope_01:m:0:0:0:w block001_slope_01_color:m:4.5:-4.5:0:w
+704	deco	60	31	0.75	0.0	1	-7	1004	1	block001_slope_02:m:0:0.5:0:w block001_slope_02_color:m:6.5:-4.5:0:w
+705	deco	31	31	0.0	0.0	1	-7	1004	1	triangle_d_02:m:2.5:-2:0:w block002_slope_01_color:m:0:0:0:w
+706	deco	61	31	0.5	0.0	1	-7	1004	1	block002_slope_02_color:m:1:-0.5:0:w block002_slope_02:m:4:-1.5:0:w
+707	deco	31	31	0.0	0.0	1	-7	1004	1	block003_slope_01_color:d:6.25:-6.25:0:w block003_slope_01:m:0:0:0:w
+708	deco	60	31	0.75	0.0	1	-7	1004	1	block003_slope_02_color:d:6.75:-3:0:w block003_slope_02:m:0.75:0:0:w
+709	slope	30	30	0.0	0.0	5	2	1004	1	block004_slope_01:m:0:0:0:w blockOutline_14:m:0:0:0:w
+710	slope	60	30	0.5	0.0	5	2	1004	1	block004_slope_02:m:0.5:0:0:w blockOutline_15:m:0.5:0:0:w
+711	slope	30	30	0.0	0.0	5	2	1004	1	block004_slope_01b:m:0:0:0:w blockOutline_14:m:0:0:0:w
+712	slope	60	30	0.0	0.0	5	2	1004	1	block004_slope_02b:m:0:0:0:w blockOutline_15:m:0:0:0:w
+713	deco	31	31	0.0	0.0	1	-7	1004	1	block004_slope_01:m:0:0:0:w
+714	deco	60	31	1.0	0.0	1	-7	1004	1	block004_slope_02:m:0.5:0:0:w
+715	deco	31	31	0.0	0.0	1	-7	1004	1	block004_slope_01b:m:0:0:0:w
+716	deco	60	31	0.5	0.0	1	-7	1004	1	block004_slope_02b:m:0.5:0:0:w
+717	trigger	0	0	0	0	5	0	0	0	-
+718	trigger	0	0	0	0	5	0	0	0	-
+719	deco	31	10	0.0	4.0	3	9	1004	1	pit_07_shine:m:0:3.5:0:w
+720	hazard	9	9	0.0	0.0	5	1	1004	1	pit_07_2:k:0:0:0:w
+721	deco	10	10	1.0	1.0	3	9	1004	1	pit_07_2_shine:m:1:0.5:0:w
+722	deco	31	31	0.0	0.0	1	-7	1004	1	square_05:m:0:0:0:w
+723	deco	31	16	0.0	0.0	1	-7	1004	1	d_block04_piece09:m:0:0:0:w
+724	deco	16	16	0.0	0.0	1	-7	1004	1	d_block04_piece10:m:0:0:0:w
+725	deco	10	10	0.0	0.0	1	-6	1	1	d_link_c_05_color:m:0:0:0:w
+726	slope	30	30	0.0	0.0	5	2	1004	1	block004_slope_01c:m:0:0:0:w blockOutline_14:m:0:0:0:w
+727	slope	60	30	0.0	0.0	5	2	1004	1	block004_slope_02c:m:0:0:0:w blockOutline_15:m:0:0:0:w
+728	slope	30	30	0.0	0.0	5	2	1004	1	block004_slope_01d:m:0:0:0:w blockOutline_14:m:0:0:0:w
+729	slope	60	30	0.0	0.0	5	2	1004	1	block004_slope_02d:m:0:0:0:w blockOutline_15:m:0:0:0:w
+730	deco	31	31	0.0	0.0	1	-7	1004	1	block004_slope_01c:m:0:0:0:w
+731	deco	60	31	0.5	0.0	1	-7	1004	1	block004_slope_02c:m:0.5:0:0:w
+732	deco	31	31	0.0	0.0	1	-7	1004	1	block004_slope_01d:m:0:0:0:w
+733	deco	60	31	0.5	0.0	1	-7	1004	1	block004_slope_02d:m:0.5:0:0:w
+734	deco	31	31	0.0	0.0	1	-7	1004	1	triangle_g_square_03:m:0:0:0:w
+735	deco	31	16	0.0	0.0	1	-7	1004	1	square_f_brick01:m:0:0:0:w
+736	deco	16	16	0.0	0.0	1	-7	1004	1	square_f_brick02:m:0:0:0:w
+737	deco	31	31	0.0	0.0	1	-7	1004	1	square_g_12:m:0:0:0:w
+738	deco	31	31	0.0	0.0	1	-7	1004	1	block005_05:m:0:0:0:w
+739	deco	31	31	0.0	0.0	1	-7	1004	1	block003_color_03:d:4:-4:0:w block003_part06:m:0:0:0:w
+740	saw	83	84	0.0	0.0	5	1	1004	1	blade_01:m:0:0:0:q
+741	saw	62	61	0.0	-0.5	5	1	1004	1	blade_02:m:0:0:0:w
+742	saw	43	43	0.0	0.0	5	1	1004	1	blade_03:m:0:0:0:w
+743	trigger	0	0	0	0	5	0	0	0	-
+744	trigger	0	0	0	0	5	0	0	0	-
+745	deco	33	84	0.75	0.0	5	10	1004	1	portal_14_back:b:0.75:0:0:w portal_14_front:n:0.75:0:0:w
+747	deco	36	88	0.75	0.0	5	10	1004	1	portal_15_back:b:0.75:0:0:w portal_15_front:n:0.75:0:0:w
+752	deco	31	22	0.0	-4.25	1	-7	1004	1	block005_02_color:d:0:7.75:0:w block005_02:m:0:-4.25:0:w
+753	deco	31	31	0.0	0.0	1	-7	1004	1	block005_03_color:d:0:0:0:w block005_03:m:4.25:-4.25:0:w
+754	deco	31	31	0.0	0.0	1	-7	1004	1	block005_04_color:d:-8.75:8.75:0:w block005_slope_square_01:m:0:0:0:w
+755	deco	31	31	0.0	0.0	1	-7	1004	1	block005_05:m:0:0:0:w
+756	deco	31	31	0.0	0.0	1	-7	1004	1	block005_06_color:d:0:0:0:w block005_06:m:0:-4.75:0:w
+757	deco	31	31	0.0	0.0	1	-7	1004	1	block005_07:m:0:0:0:w puzzle_base:d:0.5:0.5:0:w block005b_07_color:d:-8.5:-0.5:0:w block005b_07_color:d:0:0:0:h
+758	deco	31	31	0.0	0.0	1	-7	1004	1	block005_08:m:0:0:0:w block005_04_color:d:-7.75:7.75:0:w block005_04_color:d:8.75:7.75:0:f
+759	deco	31	31	0.0	0.0	1	-7	1004	1	block005_09_color:d:0:0:0:w block005_09:m:0:0:0:w
+762	deco	31	31	0.0	0.0	1	-7	1004	1	block005_slope_01_color:d:0:0:0:w block005_slope_01:m:6.25:-6.75:0:w
+763	deco	60	31	0.5	0.0	1	-7	1004	1	block005_slope_02_color:d:0.5:0:0:w block005_slope_02:m:11.25:-6.5:0:w
+764	deco	31	31	0.0	0.0	1	-7	1004	1	block005_slope_square_01_color:d:-9:8.5:0:w block005_slope_square_01:m:0:0:0:w
+765	deco	31	31	0.0	0.0	1	-7	1004	1	block005_slope_square_02_color:d:-4.25:8.5:0:w block005_slope_square_02:m:0:0:0:w
+766	deco	31	31	0.0	0.0	1	-7	1004	1	block005_slope_square_03:m:0:0:0:w
+767	deco	16	26	0.0	-0.5	3	9	1007	1	d_spikeWave_03:m:0:-0.5:0:w
+768	hazard	16	14	0.0	0.0	5	1	1004	1	pit_05_03:k:0:0:0:w
+769	deco	31	16	0.0	-4.5	1	-7	1004	1	block005_02_color:d:0:4.5:0:w plank005_01:m:0:-3.5:0:w
+770	deco	31	20	0.0	-2.25	1	-7	1004	1	plank005_02_color:d:0:5:0:w plank005_02:m:0:-1.25:0:w
+771	deco	31	31	0.0	0.0	1	-7	1004	1	block005_slope_01_color:d:0:0:0:w plank005_slope_01:m:6.25:-6.75:0:w
+772	deco	60	31	0.5	0.0	1	-7	1004	1	block005_slope_02_color:d:0.5:0:0:w plank005_slope_02:m:11.25:-6.5:0:w
+773	deco	27	24	-2.0	3.25	1	-7	1004	1	plank005_slope_square_01:m:-1.5:3:0:w block005b_04_color:d:-8.5:8.5:0:w plank005b_slope_square_01_color:d:-8:8:0:w
+774	deco	31	26	0.0	2.75	1	-7	1004	1	block005_slope_square_02_color:d:-3.25:8.5:0:w plank005_slope_square_02:m:0:1.75:0:w
+775	deco	26	10	-2.5	10.25	1	-7	1004	1	plank005_slope_square_03:m:-2.5:10.25:0:w
+807	deco	31	31	0.0	0.0	1	-7	1004	1	block005_05:m:0:0:0:w block007_01:k:0:0:0:w block007_color_007:d:1:10.5:0:w
+808	deco	31	31	0.0	0.0	1	-7	1004	1	square_g_11:m:0.5:0.5:0:w block007_01:k:0:0:0:w block007_color_007:d:1:10.5:0:w
+809	deco	31	31	0.0	0.0	1	-7	1004	1	block005_05:m:0:0:0:w block007_02:k:0:0:0:w block007_color_007:d:1:10.5:0:w block007_color_004:d:-11:0:0:w
+810	deco	31	31	0.0	0.0	1	-7	1004	1	square_g_11:m:0.5:0.5:0:w block007_02:k:0:0:0:w block007_color_007:d:1:10.5:0:w block007_color_004:d:-11:0:0:w
+811	deco	31	31	0.0	0.0	1	-7	1004	1	block005_05:m:0:0:0:w block007_03:k:0:0:0:w block007_color_004:d:-11:0:0:w block007_color_004:d:10.5:0:180:w
+812	deco	31	31	0.0	0.0	1	-7	1004	1	square_g_11:m:0.5:0:0:w block007_03:k:0:0:0:w block007_color_004:d:-11:0:0:w block007_color_004:d:10.5:0:180:w
+813	deco	31	31	0.0	0.0	1	-7	1004	1	block005_05:m:0:0:0:w block007_04:k:0:0:0:w block007_color_003:d:0:10.5:0:w block007_color_004:d:-11:0:0:w block007_color_004:d:11:0:180:w
+814	deco	31	31	0.0	0.0	1	-7	1004	1	square_g_11:m:0:-0.5:0:w block007_04:k:0:0:0:w block007_color_003:d:0:10.5:0:w block007_color_004:d:-11:0:0:w block007_color_004:d:11:0:180:w
+815	deco	31	31	0.0	0.0	1	-7	1004	1	block005_05:m:0:0:0:w block007_05:k:0:0:0:w block007_color_003:d:0:10.5:0:w block007_color_004:d:-11:0:0:w block007_color_004:d:10.5:0:180:w block007_color_003:d:0:-11.5:180:w
+816	deco	31	31	0.0	0.0	1	-7	1004	1	square_g_11:m:0:0:0:w block007_05:k:0:0:0:w block007_color_003:d:0:10.5:0:w block007_color_004:d:-11:0:0:w block007_color_004:d:10.5:0:180:w block007_color_003:d:0:-11.5:180:w
+817	deco	31	31	0.0	0.0	1	-7	1004	1	plank005_slope_square_01:d:0:0.25:0:w block005_05:m:0:0:0:w
+818	deco	31	31	0.0	0.0	1	-7	1004	1	plank005_slope_square_01:d:0:0.25:0:w square_g_11:m:0:0:0:w
+819	deco	31	31	0.0	0.0	1	-7	1004	1	d_link_d_05_color:d:0:7.5:0:w block005_05:m:0:0:0:w
+820	deco	31	31	0.0	0.0	1	-7	1004	1	d_link_d_05_color:d:0:7.5:0:w triangle_g_square_03:m:0:0:0:w
+821	deco	31	31	0.0	0.0	1	-7	1004	1	dropRing_01_extra:d:0:0:0:w block005_05:m:0:0:0:w
+822	deco	31	31	0.0	0.0	1	-7	1004	1	dropRing_01_extra:d:0:0:0:w triangle_g_square_03:m:0:0:0:w
+823	deco	31	31	0.0	0.0	1	-7	1004	1	block005_05:m:0:0:0:w
+824	deco	31	31	0.0	0.0	1	-7	1004	1	triangle_g_square_03:m:0:0:0:w
+825	deco	31	31	0.0	0.0	1	-7	1004	1	square_g_11:m:0:0:0:w block007_09:k:0:0:0:w block007_bgcolor_001:d:0:0:0:w
+826	deco	31	31	0.0	0.0	1	-7	1004	1	block004_slope_01b:m:0.5:0:0:w block007_slope_01:k:0:0:0:w block007_slope_01_color:d:0:-2.5:0:w
+827	deco	31	31	0.0	0.0	1	-7	1004	1	block004_slope_01d:m:0:0:0:w block007_slope_01:k:0.5:0:0:w block007_slope_01_color:d:0:-2.5:0:w
+828	deco	61	31	0.0	0.0	1	-7	1004	1	block004_slope_02b:m:0:-1:0:w block007_slope_02:k:0:0:0:w block007_slope_02_color:d:-2:-3:0:w
+829	deco	61	31	0.0	0.0	1	-7	1004	1	block004_slope_02d:m:0:-1:0:w block007_slope_02:k:0:0:0:w block007_slope_02_color:d:-2:-3:0:w
+830	deco	31	31	0.0	0.0	1	-7	1004	1	block007_slope_square_01_color:d:-11.5:13.75:0:w block005_05:m:0:0:0:w
+831	deco	31	31	0.0	0.0	1	-7	1004	1	block007_slope_square_01_color:d:-11.5:13.75:0:w square_g_11:m:0:0:0:w
+832	deco	31	31	0.0	0.0	1	-7	1004	1	block007_slope_square_02_color:d:-9.5:13.25:0:w block005_05:m:0:0:0:w
+833	deco	31	31	0.0	0.0	1	-7	1004	1	block007_slope_square_02_color:d:-9.5:13.25:0:w triangle_g_square_03:m:0:0:0:w
+841	deco	31	31	0.0	0.0	1	-7	1004	1	block007b_01_color:d:5.25:-5.25:0:w block007b_01:m:0:0:0:w
+842	deco	31	31	0.0	0.0	1	-7	1004	1	block007b_05:m:0:0:0:q block007b_03:m:0:-11.5:180:w block007b_02_color:d:0:5:0:w
+843	deco	31	31	0.0	0.0	1	-7	1004	1	block007b_03:m:0:11.5:0:w block007b_03:m:0:-11.5:180:w block007b_03_color:d:0:0:0:w
+844	deco	31	31	0.0	0.0	1	-7	1004	1	block007b_03:m:0:11.5:0:w block007b_03:m:0:-11.5:180:w block007b_04_color:d:0:0:0:w
+845	deco	31	31	0.0	0.0	1	-7	1004	1	block007b_05:m:0:0:0:q block007b_05_color:d:0:0:0:w
+846	deco	31	31	0.0	0.0	1	-7	1004	1	block007b_06:m:0:0:0:w block007b_06_color:d:0:-5.5:0:w
+847	deco	31	31	0.0	0.0	1	-7	1004	1	block007b_07_color:d:0:0:0:w block007b_07:m:0:0:0:w
+848	deco	31	31	0.0	0.0	1	-7	1004	1	block007b_08_color:d:0:0:0:w block007b_08:m:0:0:0:w
+850	deco	16	16	0.0	0.0	1	-7	1004	1	block009_part_02:m:0.5:-0.5:0:w block008_02:m:0:0:0:w
+853	deco	16	16	0.0	0.0	1	-7	1004	1	block008_10:m:-0.5:0.5:0:w block008_09:m:0.5:-0.5:0:w block008_03:m:0:0:0:w
+854	deco	16	16	0.0	0.0	1	-7	1004	1	block008_04_color:d:0.5:-0.5:0:w block008_04:m:0:0:0:w
+855	deco	16	16	0.0	0.0	1	-7	1004	1	block008_05_color:d:-5:5:0:w block008_05:m:0:0:0:w
+856	deco	16	16	0.0	0.0	1	-7	1004	1	block008_06:m:0:0:0:w
+857	deco	16	16	0.0	0.0	1	-7	1004	1	block008_07_color:d:0:-0.5:0:w block008_07:m:0:0:0:w
+859	deco	16	16	0.0	0.0	1	-7	1004	1	block008_08_color:d:-5.75:0.75:0:w block008_05:m:0.5:0:0:w
+861	deco	16	16	0.0	0.0	1	-7	1004	1	block008_11:m:-0.5:0.5:0:w block008_09:m:0.5:-0.5:0:w
+862	deco	16	16	0.0	0.0	1	-7	1004	1	block008_11:m:0.5:-0.5:0:w block008_10:m:-0.5:0.5:0:w
+863	deco	16	16	0.0	0.0	1	-7	1004	1	block012b_10:d:-0.5:0:0:w block008_11:m:0:0:0:w
+867	deco	31	31	0.0	0.0	1	-7	1004	1	block009_01_color:d:0:0:0:w block009_01:m:0:0:0:w
+868	deco	31	31	0.0	0.0	1	-7	1004	1	block009_02_color:d:0:0:0:w block009_02:m:0:0:0:w
+869	deco	31	31	0.0	0.0	1	-7	1004	1	block009_03_color:d:0:-0.5:0:w block009_03:m:0:0:0:w
+870	deco	31	31	0.0	0.0	1	-7	1004	1	block009_04_color:d:0:-0.5:0:w block009_04:m:0:0:0:w
+871	deco	31	31	0.0	0.0	1	-7	1004	1	block009_05_color:d:1:-0.25:0:w block009_05:m:0:0:0:w
+872	deco	31	31	0.0	0.0	1	-7	1004	1	block009_06_color:d:-1:-0.25:0:w block009_06:m:0:0:0:w
+873	deco	31	16	0.0	0.0	1	-7	1004	1	block009_part_01_color:d:0:-0.75:0:w block009c_02:m:0:0:0:w
+874	deco	16	16	0.0	0.0	1	-7	1004	1	block009_part_02_color:d:0:-0.75:0:w block008_02:m:0:-0.5:0:w
+877	deco	31	31	0.0	0.0	1	-7	1004	1	block009_slope_01_color:d:6:-3.25:0:w block009_slope_01:m:0:0:0:w
+878	deco	61	31	0.0	0.0	1	-7	1004	1	block009_slope_02_color:d:15.25:-3.75:0:w block009_slope_02:m:0:0:0:w
+880	deco	31	31	0.0	0.0	1	-7	1004	1	block009b_01_color:d:0:-1:0:w block009b_01:m:0:0:0:w
+881	deco	31	31	0.0	0.0	1	-7	1004	1	block009b_02_color:d:0:-1:0:w block009b_02:m:0:0:0:w
+882	deco	22	31	4.5	0.0	1	-7	1004	1	block009b_03_color:d:5.25:-1:0:w block009b_03:m:4.5:0:0:w
+883	deco	22	31	-4.5	0.0	1	-7	1004	1	block009b_04_color:d:-5.25:-1:0:w block009b_04:m:-4.5:0:0:w
+884	deco	28	31	1.5	0.0	1	-7	1004	1	block009b_05_color:d:2.25:-1:0:w block009b_05:m:1.5:0:0:w
+885	deco	28	31	-1.5	0.0	1	-7	1004	1	block009b_06_color:d:-2.25:-1:0:w block009b_06:m:-1.5:0:0:w
+886	slope	30	30	0.0	0.0	5	2	1004	1	block009b_slope_01:m:0:-0.5:0:w lighttriangle_01_02_color:m:0.5:0.5:0:w block009b_03:m:4:0:0:w
+887	slope	60	30	0.0	0.0	5	2	1004	1	block009b_slope_02:m:0:0:0:w
+888	deco	31	31	0.0	0.0	1	-7	1004	1	block009b_slope_01_color:d:5.25:-1.25:0:w block009b_slope_01:m:0:0:0:w
+889	deco	61	31	0.0	0.0	1	-7	1004	1	block009b_slope_02_color:d:5.25:-1:0:w block009b_slope_02:m:0:0:0:w
+890	deco	31	31	0.0	0.0	1	-7	1004	1	block009c_color_01:d:0:12.5:0:w block009c_11:m:0:0:0:w
+891	deco	31	16	0.0	0.0	1	-7	1004	1	block009c_02_color:d:0:1:0:w block009_part_01:m:0:0.5:0:w
+893	deco	12	16	0.0	0.0	1	-7	1004	1	block009c_05:m:0.5:-0.5:0:w block009c_04:m:-0.5:0.5:0:w
+894	deco	12	16	0.0	0.0	1	-7	1004	1	block009c_05_color:d:-4:-2:0:w block009c_05:m:0:0.5:0:w
+895	deco	31	31	0.0	0.0	1	-7	1004	1	block006_slope_01_color:d:0.5:-0.5:0:w block009c_slope_01:m:0:0:0:w
+896	deco	61	31	0.0	0.0	1	-7	1004	1	block007_slope_02_color:d:1.5:0:0:w block009c_slope_02:m:0:0:0:w
+899	trigger	0	0	0	0	5	0	0	0	-
+900	trigger	0	0	0	0	5	0	0	0	-
+901	trigger	0	0	0	0	5	0	0	0	-
+915	trigger	0	0	0	0	5	0	0	0	-
+1006	trigger	0	0	0	0	5	0	0	0	-
+1007	trigger	0	0	0	0	5	0	0	0	-
+1022	deco	31	31	0.0	0.0	3	12	1004	1	gravJumpRing_01:n:0:0:0:w
+1049	trigger	0	0	0	0	5	0	0	0	-
+1268	trigger	0	0	0	0	5	0	0	0	-
+1275	deco	31	22	0.0	0.0	5	2	1004	1	d_key01:n:0:0:0:w
+1276	deco	23	31	0.0	0.0	5	2	1004	1	d_keyHole01:n:0:0:0:w
+1329	deco	40	40	0.0	0.0	5	2	1004	1	secretCoin_2_01:n:0:0:0:w
+1330	deco	34	33	0.0	-0.5	3	12	1004	1	dropRing_01:n:0:0:0:w
+1331	deco	33	84	0.0	-0.25	5	10	1004	1	portal_17_back:b:0:-0.25:0:w portal_17_front:n:0:-0.25:0:w
+1332	deco	30	7	0.0	0.0	3	12	1004	1	bump_02:n:0:0:0:w
+1333	deco	33	32	0.0	-0.5	3	12	1004	1	ring_02:n:0.5:-0.5:0:w
+1334	deco	69	56	0.0	0.0	1	-6	1004	1	boost_05:n:0:0:0:w
+1346	trigger	0	0	0	0	5	0	0	0	-
+1347	trigger	0	0	0	0	5	0	0	0	-
+1520	trigger	0	0	0	0	5	0	0	0	-
+1585	trigger	0	0	0	0	5	0	0	0	-
+1586	deco	25	25	0.0	0.0	5	2	1004	1	d_heart01:n:0:0:0:w
+1587	deco	26	26	0.0	0.0	5	2	1004	1	d_heart01_match:n:0:0:0:w
+1588	deco	23	24	0.0	0.0	5	2	1004	1	d_potion01:n:0:1:0:w
+1589	deco	27	26	0.0	0.0	5	2	1004	1	d_potion01_match:n:0:0:0:w
+1594	deco	30	30	0.0	0.0	3	12	1011	1	block006_color_05:d:0:0:0:w
+1600	deco	27	28	0.0	0.0	5	2	1004	1	d_skull01:n:0:0:0:w
+1601	deco	27	27	0.0	0.0	5	2	1004	1	d_skull01_match:n:0:0:0:w
+1611	trigger	0	0	0	0	5	0	0	0	-
+1616	trigger	0	0	0	0	5	0	0	0	-
+1704	deco	34	36	0.0	0.0	3	12	1004	1	dashRing_01:n:-1:-0.25:0:w
+1751	deco	34	36	0.0	0.0	3	12	1004	1	dashRing_02:n:-1:-0.25:0:w
+1811	trigger	0	0	0	0	5	0	0	0	-
+1812	trigger	0	0	0	0	5	0	0	0	-
+1814	trigger	0	0	0	0	5	0	0	0	-
+1815	trigger	0	0	0	0	5	0	0	0	-
+1817	trigger	0	0	0	0	5	0	0	0	-
+1818	trigger	0	0	0	0	5	0	0	0	-
+1819	trigger	0	0	0	0	5	0	0	0	-

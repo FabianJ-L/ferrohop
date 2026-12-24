@@ -1,0 +1,11 @@
+[package]
+name = "ferrohop-game"
+description = "Game rules: movement, collisions and triggers"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+ferrohop-level = { path = "../level" }

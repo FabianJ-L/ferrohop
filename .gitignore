@@ -1,0 +1,7 @@
+/target
+# Never commit game assets, save files or other people's levels
+/assets-local
+*.dat
+*.gmd
+*.plist
+*.lvl

@@ -1,0 +1,26 @@
+name: Something is wrong
+description: Crashes, wrong graphics, or movement that differs from the original
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+      description: For levels, the name or online number and the percentage help most.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System and GPU
+      placeholder: Arch Linux, Radeon 780M
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of ferrohop
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Please do not attach files of the original game or levels made by other people.
