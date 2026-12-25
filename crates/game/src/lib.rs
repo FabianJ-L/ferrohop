@@ -7,6 +7,7 @@
 pub mod bot;
 mod env;
 mod player;
+pub mod vision;
 
 pub use env::{Body, Env, Glow, PLAYER_COLORS, Pose};
 pub use player::{Event, Mode, Player};

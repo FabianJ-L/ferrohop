@@ -173,6 +173,16 @@ impl Player {
         }
     }
 
+    /// Whether a press has not caused anything yet.
+    pub fn queued(&self) -> bool {
+        self.queued
+    }
+
+    /// Seconds a robot can still push itself up.
+    pub fn boost(&self) -> f32 {
+        self.boost
+    }
+
     pub fn press(&mut self) {
         self.queued = true;
     }
@@ -545,7 +555,7 @@ impl Player {
 }
 
 /// Half width and height of the area an object covers once it is rotated.
-fn extent(body: &Body, pose: Pose) -> (f32, f32) {
+pub(crate) fn extent(body: &Body, pose: Pose) -> (f32, f32) {
     let (w, h) = body.half;
     if pose.rotation == 0.0 || body.class == Some(Class::Saw) {
         return (w, h);

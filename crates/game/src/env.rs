@@ -124,6 +124,11 @@ struct Fixed {
     end: f32,
 }
 
+/// How far from its middle an object can be touched by the middle of a player.
+fn reach(body: &Body) -> f32 {
+    body.half.0.hypot(body.half.1) + 20.0
+}
+
 /// Everything in the level except the player.
 #[derive(Clone)]
 pub struct Env {
@@ -176,7 +181,7 @@ impl Env {
                 continue;
             }
             // Bins are looked up by the middle of the player, so add its size.
-            let reach = b.half.0.hypot(b.half.1) + 20.0;
+            let reach = reach(b);
             let first = ((b.start.x - reach) / BIN).max(0.0) as usize;
             let end = ((b.start.x + reach) / BIN).max(0.0) as usize;
             for bin in bins.iter_mut().take(end + 1).skip(first) {
@@ -292,6 +297,29 @@ impl Env {
             let (body, pose) = (self.body(i), self.pose(i));
             if (pose.x - x).abs() < 40.0 + body.half.0 + body.half.1 && self.enabled(i) {
                 f(i, body, pose);
+            }
+        }
+    }
+
+    /// Calls `f` once for every object between two positions that can be touched.
+    pub(crate) fn window(&self, from: f32, to: f32, mut f: impl FnMut(&Body, Pose)) {
+        let bin = |x: f32| (x.max(0.0) / BIN) as usize;
+        let (first, last) = (bin(from), bin(to));
+        for number in first..=last.min(self.fixed.bins.len().saturating_sub(1)) {
+            for &i in &self.fixed.bins[number] {
+                let body = self.body(i);
+                // Wide objects are in several bins.
+                let start = bin(body.start.x - reach(body)).max(first);
+                if start == number && !self.hidden.contains(&i) {
+                    f(body, body.start);
+                }
+            }
+        }
+        for &i in &self.fixed.moving {
+            let (body, pose) = (self.body(i), self.pose(i));
+            let far = reach(body);
+            if pose.x + far > from && pose.x - far < to && self.enabled(i) {
+                f(body, pose);
             }
         }
     }
