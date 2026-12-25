@@ -8,9 +8,13 @@ also runs without the game, with its own demo level and graphics.
 [![Release](https://img.shields.io/github/v/release/FabianJ-L/ferrohop)](https://github.com/FabianJ-L/ferrohop/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-![The built-in demo level, played by the bot](docs/demo.gif)
+[![Watch the ferrohop trailer on YouTube](https://i.ytimg.com/vi/1VJNh6ef6G8/maxresdefault.jpg)](https://youtu.be/1VJNh6ef6G8)
 
-*The built-in demo level with ferrohop's own graphics, played by the bot.*
+**[▶ Watch the trailer](https://youtu.be/1VJNh6ef6G8)** (50 seconds) to see it with the
+graphics and levels of an installed copy. Without the game you get the built-in
+demo level, here played by the bot:
+
+![The built-in demo level, played by the bot](docs/demo.gif)
 
 > Unofficial fan project. Not affiliated with, endorsed or sponsored by RobTop
 > Games. "Geometry Dash" is a trademark of its owner and is only used to
