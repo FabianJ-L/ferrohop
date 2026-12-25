@@ -285,7 +285,7 @@ impl Status<'_> {
 
     /// The picture the network gets, cell by cell, and what it does with it.
     fn draw_vision(&self, out: &mut Painter, (right, top): (f32, f32), session: &Session) {
-        const CELL: f32 = 4.4;
+        const CELL: f32 = 3.8;
         let (width, height) = (vision::COLUMNS as f32 * CELL, vision::ROWS as f32 * CELL);
         let left = right - width;
         let middle = (left + width / 2.0, top - height / 2.0);
@@ -295,8 +295,12 @@ impl Status<'_> {
         const COLORS: [[f32; 3]; vision::CHANNELS] = [
             [0.55, 0.65, 0.85],
             [1.0, 0.25, 0.25],
+            [1.0, 0.5, 0.9],
             [1.0, 0.9, 0.2],
-            [1.0, 0.6, 0.1],
+            [1.0, 0.4, 0.2],
+            [1.0, 0.5, 0.9],
+            [1.0, 0.9, 0.2],
+            [1.0, 0.4, 0.2],
             [0.2, 0.9, 1.0],
             [0.8, 0.4, 1.0],
         ];

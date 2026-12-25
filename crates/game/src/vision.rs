@@ -9,20 +9,22 @@ use crate::player::{Action, Player, Turn, action, extent};
 /// Side of a cell in level units, half a block.
 pub const CELL: f32 = 15.0;
 pub const COLUMNS: usize = 30;
-pub const ROWS: usize = 22;
+pub const ROWS: usize = 32;
 /// Columns behind the player.
 pub const BEHIND: usize = 3;
-pub const CHANNELS: usize = 6;
+pub const CHANNELS: usize = 10;
 pub const PICTURE: usize = CHANNELS * ROWS * COLUMNS;
 pub const NUMBERS: usize = 21;
 
 pub const SOLID: usize = 0;
 pub const HAZARD: usize = 1;
-pub const ORB: usize = 2;
-pub const PAD: usize = 3;
+/// Orbs and pads by their strength: weak, normal, strong. They look much alike
+/// but lead to very different places.
+pub const ORBS: [usize; 3] = [2, 3, 4];
+pub const PADS: [usize; 3] = [5, 6, 7];
 /// Whatever turns gravity around.
-pub const GRAVITY: usize = 4;
-pub const PORTAL: usize = 5;
+pub const GRAVITY: usize = 8;
+pub const PORTAL: usize = 9;
 
 /// Fills `out` with one byte per channel, row and column. Row 0 is at the head
 /// side of the player, so everything looks the same with gravity turned around.
@@ -50,13 +52,13 @@ pub fn picture(env: &Env, player: &Player, out: &mut [u8]) {
                         if turn == Turn::Yes {
                             canvas.fill(GRAVITY, xs, ys, 1.0);
                         }
-                        (ORB, 0.6 + v * 0.29)
+                        (ORBS[usize::from(v > 0.9) + usize::from(v > 1.2)], 1.0)
                     }
                     Some(Action::Pad(v, turn)) => {
                         if turn == Turn::Yes {
                             canvas.fill(GRAVITY, xs, ys, 1.0);
                         }
-                        (PAD, 0.48 + v * 0.29)
+                        (PADS[usize::from(v > 1.2) + usize::from(v > 1.6)], 1.0)
                     }
                     Some(Action::Gravity(g)) if g != player.gravity => (GRAVITY, 0.6),
                     Some(Action::Mode(mode)) => (PORTAL, 0.3 + 0.08 * mode as u8 as f32),
@@ -197,6 +199,18 @@ mod tests {
         let mut turned = vec![0; PICTURE];
         picture(&other.env, &game.player, &mut turned);
         assert!(p == turned);
+    }
+
+    #[test]
+    fn tells_weak_and_strong_pads_apart() {
+        for (id, channel) in [(140, PADS[0]), (35, PADS[1]), (1332, PADS[2])] {
+            let (_, p) = look(&format!(";1,{id},2,90,3,2;1,1,2,3000,3,900;"));
+            let sum = |c: usize| {
+                p[c * ROWS * COLUMNS..][..ROWS * COLUMNS].iter().map(|v| u32::from(*v)).sum::<u32>()
+            };
+            assert!(sum(channel) > 0);
+            assert_eq!(PADS.iter().map(|&c| sum(c)).sum::<u32>(), sum(channel));
+        }
     }
 
     #[test]
