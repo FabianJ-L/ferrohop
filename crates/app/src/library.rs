@@ -85,6 +85,20 @@ fn song(entry: &LevelEntry, install: &Install) -> Option<PathBuf> {
     Some(path).filter(|p| p.is_file())
 }
 
+/// Music of a main level, found by the name of its file.
+pub fn main_song(file: &str, install: Option<&Install>) -> Option<PathBuf> {
+    let install = install?;
+    let path = Path::new(file);
+    if path.parent()?.canonicalize().ok()?
+        != install.resources.join("levels").canonicalize().ok()?
+    {
+        return None;
+    }
+    let number: usize = path.file_stem()?.to_str()?.parse().ok()?;
+    let (_, song) = MAIN.get(number.checked_sub(1)?)?;
+    Some(install.resources.join(format!("{song}.mp3")))
+}
+
 /// Main levels first, then created and downloaded ones from the save files.
 pub fn levels(install: &Install) -> Vec<Item> {
     let mut out = Vec::new();

@@ -1,6 +1,7 @@
 mod audio;
 mod demo;
 mod draw;
+mod film;
 mod install;
 mod library;
 mod menu;
@@ -34,6 +35,9 @@ const USAGE: &str = "Usage:
   ferrohop play <file> [level]       play a level from a file
   ferrohop info <file>               list the levels in a .dat, .gmd or level string file
   ferrohop film <file> <folder>      save pictures of the bot playing a level
+  ferrohop film-tries <file> <tries> <video>
+                                     make a video of recorded attempts, needs ffmpeg
+  ferrohop export-demo <file>        save the demo level as a file
   ferrohop bench <file> [level]      measure the drawing speed at the fullest spot
   ferrohop bench-run <width> <height> <file>...
                                      let the bot play levels and time every frame
@@ -60,6 +64,8 @@ fn main() -> ExitCode {
         ["info", file] => info(file),
         ["demo"] => play("demo", "1"),
         ["film", file, folder] => film(file, folder),
+        ["film-tries", file, tries, video] => film::tries(file, tries, video),
+        ["export-demo", file] => export_demo(file),
         ["bench", file] => bench(file, "1"),
         ["bench-run", width, height, ref files @ ..] => bench_run(width, height, files),
         ["bench", file, number] => bench(file, number),
@@ -212,6 +218,12 @@ fn film(file: &str, folder: &str) -> Result<(), Error> {
             save_picture(&screen, &png.to_string_lossy(), FILM)?;
         }
     }
+    Ok(())
+}
+
+fn export_demo(file: &str) -> Result<(), Error> {
+    let mut out = std::fs::File::create_new(file).map_err(|e| format!("{file}: {e}"))?;
+    std::io::Write::write_all(&mut out, demo::entry().data.as_bytes())?;
     Ok(())
 }
 

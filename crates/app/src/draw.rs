@@ -12,6 +12,9 @@ pub const GREEN: [f32; 4] = [0.45, 1.0, 0.35, 1.0];
 pub struct Painter<'a> {
     pub assets: &'a Assets,
     pub sprites: Vec<Sprite>,
+    /// First and second colour of the icons, and how opaque they are.
+    pub colors: [[f32; 3]; 2],
+    pub opacity: f32,
 }
 
 #[derive(Clone, Copy, PartialEq)]
@@ -23,7 +26,7 @@ pub enum Align {
 
 impl<'a> Painter<'a> {
     pub fn new(assets: &'a Assets) -> Self {
-        Self { assets, sprites: Vec::new() }
+        Self { assets, sprites: Vec::new(), colors: PLAYER_COLORS, opacity: 1.0 }
     }
 
     /// Writes a line of the given height around `y`.
@@ -87,11 +90,15 @@ impl<'a> Painter<'a> {
         rotation: f32,
         swap: bool,
     ) {
-        let [first, second] = PLAYER_COLORS.map(|[r, g, b]| [r, g, b, 1.0]);
+        let opacity = self.opacity;
+        let [first, second] = self.colors.map(|[r, g, b]| [r, g, b, opacity]);
         let (first, second) = if swap { (second, first) } else { (first, second) };
-        for (part, color) in
-            [("_3", [1.0, 1.0, 1.0, 0.6]), ("_2", second), ("", first), ("_extra", WHITE)]
-        {
+        for (part, color) in [
+            ("_3", [1.0, 1.0, 1.0, 0.6 * opacity]),
+            ("_2", second),
+            ("", first),
+            ("_extra", [1.0, 1.0, 1.0, opacity]),
+        ] {
             if let Some(frame) = self.assets.frame(&format!("{name}{part}")) {
                 self.sprites.push(Sprite::new(frame, place, scale, rotation, color));
             }
@@ -101,21 +108,21 @@ impl<'a> Painter<'a> {
     pub fn player(&mut self, p: &Player, (x, y): (f32, f32), time: f32, swap: bool) {
         let size = if p.mini { 0.6 } else { 1.0 };
         if !self.assets.is_original() {
-            let [r, g, b] = PLAYER_COLORS[usize::from(swap)];
+            let ([r, g, b], opacity) = (self.colors[usize::from(swap)], self.opacity);
             let side = 30.0 * size * if p.mode == Mode::Wave { 0.4 } else { 1.0 };
             self.stretched(
                 "#block",
                 (x, y),
                 (32.0 / 30.0 * side, 32.0 / 30.0 * side),
                 p.rotation,
-                [r, g, b, 1.0],
+                [r, g, b, opacity],
             );
             // Our own look: a nut, darker than the cube around it.
-            let dark = [r * 0.25, g * 0.25, b * 0.25, 1.0];
+            let dark = [r * 0.25, g * 0.25, b * 0.25, opacity];
             for (name, part) in [("#frame", 1.07), ("#orb", 0.6)] {
                 self.stretched(name, (x, y), (side * part, side * part), p.rotation, dark);
             }
-            let light = [r, g, b, 1.0];
+            let light = [r, g, b, opacity];
             self.stretched("#block", (x, y), (side * 0.27, side * 0.27), p.rotation + 45.0, light);
             return;
         }

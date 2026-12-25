@@ -32,6 +32,7 @@ pub struct Session {
     pub name: String,
     /// Seconds into the song where the level starts.
     pub song_start: f64,
+    /// Shown at the start, unless it is 0.
     pub attempt: u32,
     pub practice: bool,
     pub paused: bool,
@@ -150,17 +151,44 @@ impl Session {
             self.effects();
         }
         if self.game.dead() {
-            let p = self.game.player.clone();
-            self.burst(p.x, p.y, 40);
-            self.ring(p.x, p.y, 1.0, PLAYER_COLORS[0]);
+            self.crash();
         }
         if self.game.finished {
             self.rest = 0.0;
         }
+        self.follow(time);
+        false
+    }
+
+    /// One step of the game, for recordings that must not depend on rounding.
+    pub fn tick(&mut self) {
+        if self.game.dead() || self.game.finished {
+            return;
+        }
+        self.game.step(self.held);
+        self.effects();
+        if self.game.dead() {
+            self.crash();
+        }
+    }
+
+    /// Moves everything but the game itself, to be used with [`Self::tick`].
+    pub fn flow(&mut self, time: f32) {
+        self.clock += time;
+        self.move_particles(time);
+        self.follow(time);
+    }
+
+    fn crash(&mut self) {
+        let p = self.game.player.clone();
+        self.burst(p.x, p.y, 40);
+        self.ring(p.x, p.y, 1.0, PLAYER_COLORS[0]);
+    }
+
+    fn follow(&mut self, time: f32) {
         self.camera.x = self.game.player.x + self.rest * self.game.player.speed + LEAD;
         let way = self.wanted_height() - self.camera.y;
         self.camera.y += way * (1.0 - (-time * 6.0).exp());
-        false
     }
 
     fn wanted_height(&self) -> f32 {
@@ -249,7 +277,7 @@ impl Session {
         (self.random >> 8) as f32 / (1 << 24) as f32 * limit
     }
 
-    fn burst(&mut self, x: f32, y: f32, count: usize) {
+    pub fn burst(&mut self, x: f32, y: f32, count: usize) {
         for _ in 0..count {
             let angle = self.next_random(std::f32::consts::TAU);
             let speed = 40.0 + self.next_random(200.0);
@@ -330,6 +358,9 @@ impl Session {
             }
             draw(out, &self.game.player, false);
         }
+        if self.attempt == 0 {
+            return;
+        }
         let label = match self.practice {
             true => format!("Practice {}", self.attempt),
             false => format!("Attempt {}", self.attempt),
@@ -378,10 +409,24 @@ impl Session {
 
     /// Calls `f` with everything needed to draw the current moment.
     pub fn with_view<T>(&self, assets: &Assets, aspect: f32, f: impl FnOnce(&View) -> T) -> T {
+        let front = |out: &mut Painter, _| self.draw_front(out, aspect);
+        self.with_extras(assets, |_| {}, front, f)
+    }
+
+    /// Like [`Self::with_view`], but `behind` draws below the player and `front`
+    /// replaces everything on top of the level.
+    pub fn with_extras<T>(
+        &self,
+        assets: &Assets,
+        behind: impl FnOnce(&mut Painter),
+        draw_front: impl FnOnce(&mut Painter, Camera),
+        f: impl FnOnce(&View) -> T,
+    ) -> T {
         let mut middle = Painter::new(assets);
+        behind(&mut middle);
         self.draw_world(&mut middle);
         let mut front = Painter::new(assets);
-        self.draw_front(&mut front, aspect);
+        draw_front(&mut front, self.camera);
         if self.mirrored {
             // The whole picture gets mirrored, so mirror this once more.
             let mirror = |s: &mut Sprite| s.mirror_at(self.camera.x);
