@@ -9,13 +9,21 @@
 //! #song      Path to the music, or `none`
 //! #vision    Shows what a learning player sees
 //! #from      Seconds to skip at the start
+//! #length    Seconds after which the video ends
+//! #data      Draws no texts and bars, but writes their values into this file
 //! ```
 //!
 //! Every other line is one attempt: how long the button was up, down, up and so
 //! on, in sixtieths of a second. After a tab there may be one digit for every
 //! sixtieth that says how much the player wanted to hold the button.
+//!
+//! The file for `#data` has one record per frame, little endian: progress from
+//! 0 to 1 (f32), attempts still alive (u16), button down (u8), how much it
+//! wanted to (u8, 255 if unknown), direction of gravity (f32) and, with
+//! `#vision`, the picture the player sees with its first row at the head.
 
-use std::io::Write;
+use std::fs::File;
+use std::io::{BufWriter, Write};
 use std::path::{Path, PathBuf};
 use std::process::{Command, Stdio};
 
@@ -43,6 +51,8 @@ struct Script {
     song: Option<PathBuf>,
     vision: bool,
     from: f32,
+    length: Option<f32>,
+    data: Option<PathBuf>,
     tries: Vec<Recorded>,
 }
 
@@ -69,6 +79,8 @@ impl Script {
                     "song" => new.song = Some(value.into()),
                     "vision" => new.vision = true,
                     "from" => new.from = value.parse()?,
+                    "length" => new.length = Some(value.parse()?),
+                    "data" => new.data = Some(value.into()),
                     _ => return Err(format!("unknown setting #{key}").into()),
                 }
                 continue;
@@ -148,7 +160,7 @@ pub fn tries(file: &str, tries: &str, video: &str) -> Result<(), Error> {
         ends.push((ghost.game.player.x, time));
     }
     let first = (0..ends.len()).max_by(|a, b| ends[*a].0.total_cmp(&ends[*b].0)).unwrap_or(0);
-    let frames = ends[first].1 + AFTER as usize;
+    let mut frames = ends[first].1 + AFTER as usize;
     let lead = recorded[first].clone();
     let mut ghosts: Vec<Ghost> = recorded
         .into_iter()
@@ -160,6 +172,18 @@ pub fn tries(file: &str, tries: &str, video: &str) -> Result<(), Error> {
     let mut session = Session::new(&level, String::new());
     session.attempt = 0;
     let skip = (script.from * FPS as f32) as usize;
+    if let Some(length) = script.length {
+        frames = frames.min(skip + (length * FPS as f32).round() as usize);
+    }
+    if frames <= skip {
+        return Err("#from lies behind the end of the attempts".into());
+    }
+    let mut data = match &script.data {
+        Some(path) => Some(BufWriter::new(
+            File::create_new(path).map_err(|e| format!("{}: {e}", path.display()))?,
+        )),
+        None => None,
+    };
     let song = script.song.clone().or_else(|| library::main_song(file, install.as_ref()));
     let song = song.filter(|s| s.is_file());
     let song = song.map(|s| (s, session.song_start + f64::from(script.from)));
@@ -198,6 +222,9 @@ pub fn tries(file: &str, tries: &str, video: &str) -> Result<(), Error> {
             held: lead.inputs.get(time).copied().unwrap_or(false) && !over,
             sure: lead.sure.get(time).copied(),
         };
+        if let Some(data) = &mut data {
+            status.write(data, &session)?;
+        }
         session.with_extras(
             &assets,
             |out| {
@@ -209,12 +236,19 @@ pub fn tries(file: &str, tries: &str, video: &str) -> Result<(), Error> {
                 }
                 (out.colors, out.opacity) = (ferrohop_game::PLAYER_COLORS, 1.0);
             },
-            |out, camera| status.draw(out, camera, &session),
+            |out, camera| {
+                if script.data.is_none() {
+                    status.draw(out, camera, &session);
+                }
+            },
             |view| screen.draw(&mut renderer, view),
         )?;
         pipe.write_all(&screen.pixels()?).map_err(|e| format!("ffmpeg stopped: {e}"))?;
     }
     drop(pipe);
+    if let Some(mut data) = data {
+        data.flush()?;
+    }
     let result = ffmpeg.wait()?;
     let percent = session.percent();
     println!("{video}: {} attempts, best {percent}%, {length:.1} s", ghosts.len() + 1);
@@ -251,6 +285,21 @@ struct Status<'a> {
 }
 
 impl Status<'_> {
+    fn write(&self, out: &mut impl Write, session: &Session) -> std::io::Result<()> {
+        let player = &session.game.player;
+        let done = if session.game.finished { 1.0 } else { session.game.progress() };
+        out.write_all(&done.to_le_bytes())?;
+        out.write_all(&(self.running as u16).to_le_bytes())?;
+        out.write_all(&[u8::from(self.held), self.sure.unwrap_or(255)])?;
+        out.write_all(&player.gravity.to_le_bytes())?;
+        if self.script.vision {
+            let mut picture = vec![0; vision::PICTURE];
+            vision::picture(&session.game.env, player, &mut picture);
+            out.write_all(&picture)?;
+        }
+        Ok(())
+    }
+
     fn draw(&self, out: &mut Painter, camera: Camera, session: &Session) {
         let (half_w, half_h) = (VIEW_HEIGHT / 2.0 * ASPECT, VIEW_HEIGHT / 2.0);
         let (left, right) = (camera.x - half_w, camera.x + half_w);
