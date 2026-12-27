@@ -31,7 +31,8 @@ demo level, here played by the bot:
 - Native on Linux, no Proton needed. The Windows build is new: it passes the
   automatic tests, but has hardly been played. macOS is untested and has no
   download yet, building it yourself may work
-- A bot that beats main levels 1 to 18, used to check the game rules
+- A bot that beats main levels 1 to 18, used to check the game rules. It also
+  measures how many milliseconds each press leaves a player
 
 ## Try it
 
@@ -96,6 +97,8 @@ will not feel exactly the same everywhere. Reports about that are very welcome.
 ferrohop play <file> [level]     # .gmd, .dat or level string
 ferrohop info <file>             # list the levels in a file
 ferrohop film demo <folder>      # pictures of the bot playing, for videos
+ferrohop film-paths demo <video> # all the ways the bot tries, needs ffmpeg
+ferrohop fairness <file> [level] # how exactly the button has to be pressed
 ferrohop bench <file> [level]
 ferrohop help
 cargo run --release -p ferrohop-game --example solve -- <files>   # the bot

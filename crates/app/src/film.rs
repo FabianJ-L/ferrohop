@@ -27,6 +27,7 @@ use std::io::{BufWriter, Write};
 use std::path::{Path, PathBuf};
 use std::process::{Command, Stdio};
 
+use ferrohop_game::bot::{self, Search};
 use ferrohop_game::{Game, STEPS, vision};
 use ferrohop_render::{Camera, Error, Offscreen, Renderer, Scene, VIEW_HEIGHT};
 
@@ -252,6 +253,89 @@ pub fn tries(file: &str, tries: &str, video: &str) -> Result<(), Error> {
     let result = ffmpeg.wait()?;
     let percent = session.percent();
     println!("{video}: {} attempts, best {percent}%, {length:.1} s", ghosts.len() + 1);
+    if result.success() { Ok(()) } else { Err("ffmpeg could not make the video".into()) }
+}
+
+/// Makes a video of the bot at work: every way it follows, a moment ahead of
+/// the player, and in green the one that gets through.
+pub fn paths(file: &str, video: &str) -> Result<(), Error> {
+    const WIDTH: usize = 400;
+    /// How far the search is ahead, and how long its traces stay.
+    const AHEAD: usize = 55;
+    const BEHIND: usize = 12;
+
+    let level = crate::entry(file, "1")?.parse()?;
+    // The demo always shows our own graphics.
+    let install = Install::find().filter(|_| file != "demo");
+    let assets = crate::graphics(install.as_ref())?;
+    let screen = Offscreen::new(SIZE)?;
+    let mut renderer = Renderer::new(&screen.gpu, Offscreen::FORMAT, &assets)?;
+    renderer.load(&screen.gpu, &assets, Scene::new(&level, &assets))?;
+
+    let inputs = bot::solve(&level, WIDTH).inputs;
+    let mut way = Vec::with_capacity(inputs.len());
+    let recorded = Recorded { inputs: inputs.clone(), sure: Vec::new() };
+    let mut ghost = Ghost::new(&Game::new(&level), recorded, 0);
+    for time in 0..inputs.len() {
+        ghost.step(time);
+        way.push((ghost.game.player.x, ghost.game.player.y));
+    }
+
+    let mut search = Search::new(&level, WIDTH);
+    let mut trace = Vec::with_capacity(inputs.len());
+    while trace.len() < inputs.len() && search.advance(None) {
+        trace.push((search.alive().collect::<Vec<_>>(), search.lost().to_vec()));
+    }
+
+    let mut session = Session::new(&level, String::new());
+    session.attempt = 0;
+    let frames = inputs.len() + AFTER as usize;
+    let length = frames as f32 / FPS as f32;
+    let song = library::main_song(file, install.as_ref()).filter(|s| s.is_file());
+    let mut ffmpeg = encoder(video, song.map(|s| (s, session.song_start)), length)?;
+    let mut pipe = ffmpeg.stdin.take().ok_or("cannot write to ffmpeg")?;
+    for time in 0..frames {
+        let over = session.game.dead() || session.game.finished;
+        session.hold(!over && inputs.get(time).copied().unwrap_or(false));
+        if !over {
+            for _ in 0..STEPS / FPS {
+                session.tick();
+            }
+        }
+        session.flow(1.0 / FPS as f32);
+        let shown = |len: usize| time.saturating_sub(BEHIND).min(len)..(time + AHEAD).min(len);
+        let followed = trace[shown(trace.len())].last().map_or(0, |t| t.0.len());
+        session.with_extras(
+            &assets,
+            |out| {
+                for (alive, lost) in &trace[shown(trace.len())] {
+                    for &place in alive {
+                        out.rect(place, (2.0, 2.0), [1.0, 1.0, 1.0, 0.45]);
+                    }
+                    for &place in lost {
+                        out.rect(place, (4.0, 4.0), RED);
+                    }
+                }
+                for &place in &way[shown(way.len())] {
+                    out.rect(place, (3.5, 3.5), GREEN);
+                }
+            },
+            |out, camera| {
+                let right = camera.x + VIEW_HEIGHT / 2.0 * ASPECT - 8.0;
+                let top = camera.y + VIEW_HEIGHT / 2.0;
+                if followed > 0 {
+                    let text = followed.to_string();
+                    out.text(&text, (right, top - 14.0), 18.0, Align::Right, WHITE);
+                    out.text("paths", (right, top - 29.0), 9.0, Align::Right, GREY);
+                }
+            },
+            |view| screen.draw(&mut renderer, view),
+        )?;
+        pipe.write_all(&screen.pixels()?).map_err(|e| format!("ffmpeg stopped: {e}"))?;
+    }
+    drop(pipe);
+    let result = ffmpeg.wait()?;
+    println!("{video}: {}%, {length:.1} s", session.percent());
     if result.success() { Ok(()) } else { Err("ffmpeg could not make the video".into()) }
 }
 

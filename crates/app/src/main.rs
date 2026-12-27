@@ -37,6 +37,8 @@ const USAGE: &str = "Usage:
   ferrohop film <file> <folder>      save pictures of the bot playing a level
   ferrohop film-tries <file> <tries> <video>
                                      make a video of recorded attempts, needs ffmpeg
+  ferrohop film-paths <file> <video> make a video of all the ways the bot tries, needs ffmpeg
+  ferrohop fairness <file> [level]   measure how exactly the button has to be pressed
   ferrohop export-demo <file>        save the demo level as a file
   ferrohop bench <file> [level]      measure the drawing speed at the fullest spot
   ferrohop bench-run <width> <height> <file>...
@@ -65,6 +67,9 @@ fn main() -> ExitCode {
         ["demo"] => play("demo", "1"),
         ["film", file, folder] => film(file, folder),
         ["film-tries", file, tries, video] => film::tries(file, tries, video),
+        ["film-paths", file, video] => film::paths(file, video),
+        ["fairness", file] => fairness(file, "1"),
+        ["fairness", file, number] => fairness(file, number),
         ["export-demo", file] => export_demo(file),
         ["bench", file] => bench(file, "1"),
         ["bench-run", width, height, ref files @ ..] => bench_run(width, height, files),
@@ -218,6 +223,36 @@ fn film(file: &str, folder: &str) -> Result<(), Error> {
             save_picture(&screen, &png.to_string_lossy(), FILM)?;
         }
     }
+    Ok(())
+}
+
+/// Prints how far presses can be off, for the way the bot found.
+fn fairness(file: &str, number: &str) -> Result<(), Error> {
+    const SHOWN: usize = 5;
+    let level = entry(file, number)?.parse()?;
+    let report = bot::solve(&level, 400);
+    if !report.finished {
+        println!(
+            "the bot only gets to {:.1}%, so this is about that part",
+            report.progress * 100.0
+        );
+    }
+    let mut presses = bot::presses(&level, &report.inputs);
+    let all = presses.len();
+    presses.retain(|p| !p.free());
+    println!("presses    {all}, {} of them need timing", presses.len());
+    if presses.is_empty() {
+        return Ok(());
+    }
+    presses.sort_by(|a, b| a.window().total_cmp(&b.window()));
+    let below = |limit: f32| presses.iter().filter(|p| p.window() < limit).count();
+    println!("typical    {:.0} ms to press", presses[presses.len() / 2].window());
+    println!("very tight {} below 40 ms, {} below 80 ms", below(40.0), below(80.0));
+    println!("tightest");
+    for p in presses.iter().take(SHOWN) {
+        println!("  at {:4.1}%  {:3.0} ms", p.progress * 100.0, p.window());
+    }
+    println!("Steps of 17 ms. Another way through the level may be easier.");
     Ok(())
 }
 
